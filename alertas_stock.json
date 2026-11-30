@@ -1,21 +1,7 @@
 {
-  "fecha": "2026-11-28",
+  "fecha": "2026-11-30",
   "entradas": [],
   "salidas": [],
-  "recepciones": [
-    {
-      "sku": "CLC",
-      "oficina": "VIT",
-      "cantidad": 2.0,
-      "nota": "Recepcion / CRISTIAN LAGOS"
-    }
-  ],
-  "consumos": [
-    {
-      "sku": "MIGNON",
-      "oficina": "VIT",
-      "cantidad": 1.0,
-      "nota": "CAMBIO DE LA CLIENTE MENESES EL LOMITO ACA POR MIGNON"
-    }
-  ]
+  "recepciones": [],
+  "consumos": []
 }

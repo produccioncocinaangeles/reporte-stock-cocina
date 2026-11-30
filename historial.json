@@ -1,5 +1,5 @@
 {
-  "ultimo_update": "2026-11-28T23:53:48",
+  "ultimo_update": "2026-11-30T00:13:27",
   "movimientos": [
     {
       "fecha": "2026-01-02",
@@ -117425,6 +117425,134 @@
       "cantidad": 1.0,
       "doc_id": "C1789",
       "nota": "CAMBIO DE LA CLIENTE MENESES EL LOMITO ACA POR MIGNON"
+    },
+    {
+      "fecha": "2026-11-29",
+      "sku": "CAC",
+      "oficina": "VIT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 22954
+    },
+    {
+      "fecha": "2026-11-29",
+      "sku": "TL",
+      "oficina": "VIT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 22955
+    },
+    {
+      "fecha": "2026-11-29",
+      "sku": "PCM",
+      "oficina": "VIT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 22955
+    },
+    {
+      "fecha": "2026-11-29",
+      "sku": "MIGNON",
+      "oficina": "VIT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 22956
+    },
+    {
+      "fecha": "2026-11-29",
+      "sku": "EPC",
+      "oficina": "VIT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 22957
+    },
+    {
+      "fecha": "2026-11-29",
+      "sku": "CAMA",
+      "oficina": "VIT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 22957
+    },
+    {
+      "fecha": "2026-11-29",
+      "sku": "CP",
+      "oficina": "VIT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 22957
+    },
+    {
+      "fecha": "2026-11-29",
+      "sku": "FCT",
+      "oficina": "VIT",
+      "tipo": "venta",
+      "cantidad": 2.0,
+      "doc_id": 22958
+    },
+    {
+      "fecha": "2026-11-29",
+      "sku": "PAC",
+      "oficina": "VIT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 22958
+    },
+    {
+      "fecha": "2026-11-29",
+      "sku": "D",
+      "oficina": "VIT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 22958
+    },
+    {
+      "fecha": "2026-11-29",
+      "sku": "LCM",
+      "oficina": "VIT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 22961
+    },
+    {
+      "fecha": "2026-11-29",
+      "sku": "BAP",
+      "oficina": "VIT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 22961
+    },
+    {
+      "fecha": "2026-11-29",
+      "sku": "D",
+      "oficina": "VIT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 22961
+    },
+    {
+      "fecha": "2026-11-29",
+      "sku": "CDM",
+      "oficina": "PAT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 22959
+    },
+    {
+      "fecha": "2026-11-29",
+      "sku": "MIGNON",
+      "oficina": "PAT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 22960
+    },
+    {
+      "fecha": "2026-11-29",
+      "sku": "RAB",
+      "oficina": "PAT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 22960
     }
   ],
   "docs_ignorar": [
