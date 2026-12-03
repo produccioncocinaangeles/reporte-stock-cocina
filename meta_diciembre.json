@@ -1,7 +1,7 @@
 {
  "anio": 2026,
  "generado": "2026-10-15",
- "regla": "meta = venta dic 2025 + venta perdida por quiebre + 10% en quebrados; sin descontar stock; sin tendencia anual",
+ "regla": "meta = venta dic 2025 + venta perdida por quiebre + 10% en quebrados; sin tendencia anual. 2026-12-03: sin AR/EPC/EPL/GALETTE; tramo 20-24 redistribuido por grupos de Navidad (nuevos reemplazan a viejos); venta de mostrador x0.75 (ritmo 2026 ~0.69 + colchon); reservas del Excel de Navidad protegidas (cada tramo >= lo reservado)",
  "tramos": [
   {
    "id": "S1",
@@ -38,15 +38,15 @@
    "proveedor": false,
    "vendido_dic_anterior": 146,
    "perdido_dic_anterior": 14.4,
-   "meta": 177,
-   "meta_vit": 132,
-   "meta_pat": 45,
+   "meta": 148,
+   "meta_vit": 110,
+   "meta_pat": 38,
    "meta_tramo": [
-    15.8,
-    17.0,
-    8.5,
-    103.0,
-    32.7
+    11.9,
+    12.8,
+    6.4,
+    92.8,
+    24.5
    ]
   },
   {
@@ -57,15 +57,15 @@
    "proveedor": false,
    "vendido_dic_anterior": 127,
    "perdido_dic_anterior": 19.1,
-   "meta": 161,
-   "meta_vit": 76,
-   "meta_pat": 85,
+   "meta": 126,
+   "meta_vit": 59,
+   "meta_pat": 67,
    "meta_tramo": [
-    22.8,
-    26.6,
-    41.8,
-    58.3,
-    11.4
+    17.1,
+    20.0,
+    31.3,
+    49.0,
+    8.6
    ]
   },
   {
@@ -76,15 +76,15 @@
    "proveedor": true,
    "vendido_dic_anterior": 0,
    "perdido_dic_anterior": 0,
-   "meta": 153,
+   "meta": 115,
    "meta_vit": 0,
-   "meta_pat": 153,
+   "meta_pat": 115,
    "meta_tramo": [
-    19.6,
-    17.7,
-    27.1,
-    68.5,
-    20.0
+    14.7,
+    13.3,
+    20.3,
+    51.4,
+    15.0
    ]
   },
   {
@@ -95,15 +95,15 @@
    "proveedor": false,
    "vendido_dic_anterior": 131,
    "perdido_dic_anterior": 0,
-   "meta": 131,
-   "meta_vit": 105,
-   "meta_pat": 26,
+   "meta": 99,
+   "meta_vit": 79,
+   "meta_pat": 20,
    "meta_tramo": [
-    10.0,
-    5.0,
-    12.0,
-    92.0,
-    12.0
+    7.5,
+    3.8,
+    9.0,
+    69.5,
+    9.0
    ]
   },
   {
@@ -114,15 +114,15 @@
    "proveedor": false,
    "vendido_dic_anterior": 114,
    "perdido_dic_anterior": 0,
-   "meta": 114,
-   "meta_vit": 47,
-   "meta_pat": 67,
+   "meta": 87,
+   "meta_vit": 36,
+   "meta_pat": 51,
    "meta_tramo": [
-    16.0,
-    10.0,
-    16.0,
-    45.0,
-    27.0
+    12.0,
+    7.5,
+    12.0,
+    35.5,
+    20.2
    ]
   },
   {
@@ -133,15 +133,15 @@
    "proveedor": false,
    "vendido_dic_anterior": 89,
    "perdido_dic_anterior": 8.5,
-   "meta": 108,
-   "meta_vit": 55,
-   "meta_pat": 53,
+   "meta": 83,
+   "meta_vit": 42,
+   "meta_pat": 41,
    "meta_tramo": [
-    13.3,
-    8.5,
-    21.8,
-    48.5,
-    15.8
+    10.0,
+    6.4,
+    16.4,
+    38.1,
+    11.9
    ]
   },
   {
@@ -152,15 +152,15 @@
    "proveedor": false,
    "vendido_dic_anterior": 66,
    "perdido_dic_anterior": 29.1,
-   "meta": 105,
-   "meta_vit": 50,
-   "meta_pat": 55,
+   "meta": 84,
+   "meta_vit": 40,
+   "meta_pat": 44,
    "meta_tramo": [
-    17.5,
-    17.5,
-    28.6,
-    35.0,
-    6.4
+    13.1,
+    13.1,
+    21.5,
+    31.5,
+    4.8
    ]
   },
   {
@@ -171,36 +171,16 @@
    "proveedor": true,
    "vendido_dic_anterior": 79,
    "perdido_dic_anterior": 8.7,
-   "meta": 97,
-   "meta_vit": 51,
-   "meta_pat": 46,
+   "meta": 74,
+   "meta_vit": 39,
+   "meta_pat": 35,
    "meta_tramo": [
-    13.5,
-    11.1,
-    24.6,
-    29.5,
-    18.4
+    10.1,
+    8.3,
+    18.5,
+    22.9,
+    13.8
    ]
-  },
-  {
-   "sku": "EPL",
-   "nombre": "EMPANADA PINO LOCO",
-   "categoria": "APERITIVOS",
-   "navidad": false,
-   "proveedor": false,
-   "vendido_dic_anterior": 0,
-   "perdido_dic_anterior": 0,
-   "meta": 92,
-   "meta_vit": 67,
-   "meta_pat": 25,
-   "meta_tramo": [
-    11.8,
-    10.7,
-    16.3,
-    41.2,
-    12.0
-   ],
-   "cocinero": "CAROLINA"
   },
   {
    "sku": "CL",
@@ -210,15 +190,15 @@
    "proveedor": false,
    "vendido_dic_anterior": 68,
    "perdido_dic_anterior": 10.5,
-   "meta": 87,
-   "meta_vit": 45,
-   "meta_pat": 42,
+   "meta": 69,
+   "meta_vit": 36,
+   "meta_pat": 33,
    "meta_tramo": [
-    15.4,
-    6.4,
-    9.0,
-    39.7,
-    16.6
+    11.6,
+    4.8,
+    6.8,
+    33.3,
+    12.5
    ]
   },
   {
@@ -229,15 +209,15 @@
    "proveedor": false,
    "vendido_dic_anterior": 70,
    "perdido_dic_anterior": 3.4,
-   "meta": 81,
-   "meta_vit": 34,
-   "meta_pat": 47,
+   "meta": 56,
+   "meta_vit": 24,
+   "meta_pat": 32,
    "meta_tramo": [
-    17.4,
+    13.0,
+    7.8,
     10.4,
-    13.9,
-    24.3,
-    15.0
+    13.6,
+    11.2
    ]
   },
   {
@@ -248,15 +228,15 @@
    "proveedor": true,
    "vendido_dic_anterior": 77,
    "perdido_dic_anterior": 0,
-   "meta": 77,
-   "meta_vit": 34,
-   "meta_pat": 43,
+   "meta": 58,
+   "meta_vit": 26,
+   "meta_pat": 32,
    "meta_tramo": [
-    33.0,
-    20.0,
-    8.0,
-    13.0,
-    3.0
+    24.8,
+    15.0,
+    6.0,
+    10.5,
+    2.2
    ]
   },
   {
@@ -267,15 +247,15 @@
    "proveedor": false,
    "vendido_dic_anterior": 53,
    "perdido_dic_anterior": 12.4,
-   "meta": 72,
-   "meta_vit": 30,
-   "meta_pat": 42,
+   "meta": 57,
+   "meta_vit": 24,
+   "meta_pat": 33,
    "meta_tramo": [
-    16.3,
-    9.5,
     12.2,
-    23.1,
-    10.9
+    7.1,
+    9.1,
+    20.1,
+    8.2
    ]
   },
   {
@@ -286,15 +266,15 @@
    "proveedor": false,
    "vendido_dic_anterior": 51,
    "perdido_dic_anterior": 10.7,
-   "meta": 68,
-   "meta_vit": 29,
-   "meta_pat": 39,
+   "meta": 46,
+   "meta_vit": 20,
+   "meta_pat": 26,
    "meta_tramo": [
-    12.0,
-    10.7,
-    10.7,
-    26.7,
-    8.0
+    9.0,
+    8.0,
+    8.0,
+    15.2,
+    6.0
    ]
   },
   {
@@ -305,15 +285,15 @@
    "proveedor": false,
    "vendido_dic_anterior": 45,
    "perdido_dic_anterior": 15.3,
-   "meta": 67,
-   "meta_vit": 61,
-   "meta_pat": 6,
+   "meta": 42,
+   "meta_vit": 38,
+   "meta_pat": 4,
    "meta_tramo": [
-    1.5,
-    3.0,
-    3.0,
-    56.6,
-    3.0
+    1.1,
+    2.2,
+    2.2,
+    33.9,
+    2.2
    ]
   },
   {
@@ -324,15 +304,15 @@
    "proveedor": false,
    "vendido_dic_anterior": 55,
    "perdido_dic_anterior": 5.8,
-   "meta": 67,
-   "meta_vit": 32,
-   "meta_pat": 35,
+   "meta": 47,
+   "meta_vit": 22,
+   "meta_pat": 25,
    "meta_tramo": [
-    7.3,
-    4.9,
-    21.9,
-    25.6,
-    7.3
+    5.5,
+    3.7,
+    16.4,
+    16.1,
+    5.5
    ]
   },
   {
@@ -343,15 +323,15 @@
    "proveedor": true,
    "vendido_dic_anterior": 24,
    "perdido_dic_anterior": 35.2,
-   "meta": 66,
-   "meta_vit": 36,
-   "meta_pat": 30,
+   "meta": 50,
+   "meta_vit": 27,
+   "meta_pat": 23,
    "meta_tramo": [
+    6.1,
+    18.6,
+    14.4,
     8.2,
-    24.8,
-    19.2,
-    11.0,
-    2.8
+    2.1
    ]
   },
   {
@@ -362,15 +342,15 @@
    "proveedor": false,
    "vendido_dic_anterior": 50,
    "perdido_dic_anterior": 9.2,
-   "meta": 66,
-   "meta_vit": 27,
-   "meta_pat": 39,
+   "meta": 51,
+   "meta_vit": 21,
+   "meta_pat": 30,
    "meta_tramo": [
-    10.6,
-    10.6,
-    18.5,
-    14.5,
-    11.9
+    7.9,
+    7.9,
+    13.9,
+    11.9,
+    8.9
    ]
   },
   {
@@ -381,15 +361,15 @@
    "proveedor": false,
    "vendido_dic_anterior": 49,
    "perdido_dic_anterior": 6.0,
-   "meta": 61,
-   "meta_vit": 48,
-   "meta_pat": 13,
+   "meta": 35,
+   "meta_vit": 28,
+   "meta_pat": 7,
    "meta_tramo": [
     0.0,
     0.0,
-    10.0,
-    49.8,
-    1.2
+    7.5,
+    26.2,
+    0.9
    ]
   },
   {
@@ -400,15 +380,15 @@
    "proveedor": false,
    "vendido_dic_anterior": 49,
    "perdido_dic_anterior": 3.5,
-   "meta": 58,
-   "meta_vit": 51,
-   "meta_pat": 7,
+   "meta": 49,
+   "meta_vit": 43,
+   "meta_pat": 6,
    "meta_tramo": [
-    4.7,
-    5.9,
-    8.3,
-    34.3,
-    4.7
+    3.5,
+    4.4,
+    6.2,
+    31.2,
+    3.5
    ]
   },
   {
@@ -419,15 +399,15 @@
    "proveedor": true,
    "vendido_dic_anterior": 50,
    "perdido_dic_anterior": 1.4,
-   "meta": 57,
-   "meta_vit": 10,
-   "meta_pat": 47,
+   "meta": 43,
+   "meta_vit": 8,
+   "meta_pat": 35,
    "meta_tramo": [
-    18.2,
-    11.4,
-    9.1,
-    13.7,
-    4.6
+    13.6,
+    8.6,
+    6.8,
+    10.3,
+    3.4
    ]
   },
   {
@@ -438,14 +418,14 @@
    "proveedor": false,
    "vendido_dic_anterior": 38,
    "perdido_dic_anterior": 13.1,
-   "meta": 57,
-   "meta_vit": 27,
-   "meta_pat": 30,
+   "meta": 44,
+   "meta_vit": 21,
+   "meta_pat": 23,
    "meta_tramo": [
-    9.0,
-    15.0,
-    21.0,
-    12.0,
+    6.8,
+    11.2,
+    15.8,
+    10.2,
     0.0
    ]
   },
@@ -457,34 +437,15 @@
    "proveedor": true,
    "vendido_dic_anterior": 49,
    "perdido_dic_anterior": 2.3,
-   "meta": 57,
-   "meta_vit": 34,
-   "meta_pat": 23,
+   "meta": 43,
+   "meta_vit": 26,
+   "meta_pat": 17,
    "meta_tramo": [
-    2.3,
-    7.0,
-    11.6,
-    34.9,
-    1.2
-   ]
-  },
-  {
-   "sku": "EPC",
-   "nombre": "EMPANADA PINO CARNE",
-   "categoria": "APERITIVOS",
-   "navidad": false,
-   "proveedor": true,
-   "vendido_dic_anterior": 0,
-   "perdido_dic_anterior": 0,
-   "meta": 56,
-   "meta_vit": 45,
-   "meta_pat": 11,
-   "meta_tramo": [
-    7.2,
-    6.5,
-    9.9,
-    25.1,
-    7.3
+    1.7,
+    5.2,
+    8.7,
+    26.4,
+    0.9
    ]
   },
   {
@@ -495,15 +456,15 @@
    "proveedor": false,
    "vendido_dic_anterior": 44,
    "perdido_dic_anterior": 4.0,
-   "meta": 53,
-   "meta_vit": 44,
-   "meta_pat": 9,
+   "meta": 57,
+   "meta_vit": 47,
+   "meta_pat": 10,
    "meta_tramo": [
     0.0,
-    1.2,
-    9.6,
-    38.5,
-    3.6
+    0.9,
+    7.2,
+    46.3,
+    2.7
    ],
    "cocinero": "JESÚS"
   },
@@ -515,15 +476,15 @@
    "proveedor": false,
    "vendido_dic_anterior": 29,
    "perdido_dic_anterior": 18.8,
-   "meta": 53,
-   "meta_vit": 24,
-   "meta_pat": 29,
+   "meta": 43,
+   "meta_vit": 19,
+   "meta_pat": 24,
    "meta_tramo": [
-    9.1,
-    14.6,
+    6.8,
+    10.9,
     0.0,
-    25.6,
-    3.7
+    22.7,
+    2.8
    ]
   },
   {
@@ -534,15 +495,15 @@
    "proveedor": false,
    "vendido_dic_anterior": 45,
    "perdido_dic_anterior": 0.9,
-   "meta": 51,
-   "meta_vit": 21,
-   "meta_pat": 30,
+   "meta": 40,
+   "meta_vit": 16,
+   "meta_pat": 24,
    "meta_tramo": [
-    6.8,
-    5.7,
-    6.8,
-    24.9,
-    6.8
+    5.1,
+    4.3,
+    5.1,
+    19.9,
+    5.1
    ]
   },
   {
@@ -553,15 +514,15 @@
    "proveedor": true,
    "vendido_dic_anterior": 39,
    "perdido_dic_anterior": 6.1,
-   "meta": 50,
-   "meta_vit": 23,
-   "meta_pat": 27,
+   "meta": 38,
+   "meta_vit": 17,
+   "meta_pat": 21,
    "meta_tramo": [
     0.0,
-    9.0,
-    7.7,
-    24.4,
-    9.0
+    6.8,
+    5.8,
+    19.0,
+    6.8
    ]
   },
   {
@@ -572,15 +533,15 @@
    "proveedor": true,
    "vendido_dic_anterior": 27,
    "perdido_dic_anterior": 18.1,
-   "meta": 50,
-   "meta_vit": 24,
-   "meta_pat": 26,
+   "meta": 39,
+   "meta_vit": 19,
+   "meta_pat": 20,
    "meta_tramo": [
-    1.9,
-    9.3,
-    9.3,
-    25.9,
-    3.7
+    1.4,
+    7.0,
+    7.0,
+    21.2,
+    2.8
    ]
   },
   {
@@ -591,15 +552,15 @@
    "proveedor": true,
    "vendido_dic_anterior": 39,
    "perdido_dic_anterior": 4.1,
-   "meta": 48,
-   "meta_vit": 30,
-   "meta_pat": 18,
+   "meta": 37,
+   "meta_vit": 23,
+   "meta_pat": 14,
    "meta_tramo": [
-    2.5,
-    7.4,
-    25.8,
-    9.8,
-    2.5
+    1.9,
+    5.6,
+    19.4,
+    8.6,
+    1.9
    ]
   },
   {
@@ -610,15 +571,15 @@
    "proveedor": true,
    "vendido_dic_anterior": 39,
    "perdido_dic_anterior": 2.8,
-   "meta": 46,
-   "meta_vit": 29,
-   "meta_pat": 17,
+   "meta": 39,
+   "meta_vit": 25,
+   "meta_pat": 14,
    "meta_tramo": [
+    2.6,
     3.5,
-    4.7,
-    5.9,
-    27.1,
-    4.7
+    4.4,
+    25.1,
+    3.5
    ]
   },
   {
@@ -629,15 +590,15 @@
    "proveedor": false,
    "vendido_dic_anterior": 46,
    "perdido_dic_anterior": 0,
-   "meta": 46,
-   "meta_vit": 17,
-   "meta_pat": 29,
+   "meta": 36,
+   "meta_vit": 13,
+   "meta_pat": 23,
    "meta_tramo": [
-    5.0,
-    5.0,
-    6.0,
-    18.0,
-    12.0
+    3.8,
+    3.8,
+    4.5,
+    14.5,
+    9.0
    ]
   },
   {
@@ -648,14 +609,14 @@
    "proveedor": false,
    "vendido_dic_anterior": 23,
    "perdido_dic_anterior": 17.6,
-   "meta": 45,
-   "meta_vit": 20,
-   "meta_pat": 25,
+   "meta": 36,
+   "meta_vit": 16,
+   "meta_pat": 20,
    "meta_tramo": [
-    11.7,
-    9.8,
-    2.0,
-    21.5,
+    8.8,
+    7.4,
+    1.5,
+    17.9,
     0.0
    ]
   },
@@ -667,15 +628,15 @@
    "proveedor": false,
    "vendido_dic_anterior": 35,
    "perdido_dic_anterior": 4.8,
-   "meta": 44,
-   "meta_vit": 24,
-   "meta_pat": 20,
+   "meta": 23,
+   "meta_vit": 13,
+   "meta_pat": 10,
    "meta_tramo": [
-    8.8,
+    6.6,
+    1.9,
+    5.6,
     2.5,
-    7.5,
-    16.3,
-    8.8
+    6.6
    ]
   },
   {
@@ -686,15 +647,15 @@
    "proveedor": false,
    "vendido_dic_anterior": 3,
    "perdido_dic_anterior": 36.1,
-   "meta": 44,
-   "meta_vit": 27,
-   "meta_pat": 17,
+   "meta": 34,
+   "meta_vit": 21,
+   "meta_pat": 13,
    "meta_tramo": [
-    5.6,
-    5.1,
-    7.8,
-    19.7,
-    5.8
+    4.2,
+    3.8,
+    5.8,
+    15.3,
+    4.3
    ]
   },
   {
@@ -705,15 +666,15 @@
    "proveedor": false,
    "vendido_dic_anterior": 44,
    "perdido_dic_anterior": 0,
-   "meta": 44,
-   "meta_vit": 31,
-   "meta_pat": 13,
+   "meta": 47,
+   "meta_vit": 33,
+   "meta_pat": 14,
    "meta_tramo": [
     0.0,
     0.0,
-    9.0,
-    26.0,
-    9.0
+    6.8,
+    33.1,
+    6.8
    ],
    "cocinero": "CAROLINA"
   },
@@ -725,15 +686,15 @@
    "proveedor": false,
    "vendido_dic_anterior": 43,
    "perdido_dic_anterior": 0,
-   "meta": 43,
-   "meta_vit": 28,
-   "meta_pat": 15,
+   "meta": 26,
+   "meta_vit": 17,
+   "meta_pat": 9,
    "meta_tramo": [
-    2.0,
-    3.0,
-    6.0,
-    20.0,
-    12.0
+    1.5,
+    2.2,
+    4.5,
+    8.2,
+    9.0
    ]
   },
   {
@@ -744,15 +705,15 @@
    "proveedor": false,
    "vendido_dic_anterior": 43,
    "perdido_dic_anterior": 0,
-   "meta": 43,
-   "meta_vit": 29,
-   "meta_pat": 14,
+   "meta": 53,
+   "meta_vit": 36,
+   "meta_pat": 17,
    "meta_tramo": [
-    2.0,
-    3.0,
-    7.0,
-    25.0,
-    6.0
+    1.5,
+    2.2,
+    5.2,
+    39.5,
+    4.5
    ]
   },
   {
@@ -763,15 +724,15 @@
    "proveedor": false,
    "vendido_dic_anterior": 32,
    "perdido_dic_anterior": 6.3,
-   "meta": 43,
-   "meta_vit": 24,
-   "meta_pat": 19,
+   "meta": 35,
+   "meta_vit": 20,
+   "meta_pat": 15,
    "meta_tramo": [
-    4.0,
-    5.4,
-    8.1,
-    21.5,
-    4.0
+    3.0,
+    4.1,
+    6.1,
+    18.6,
+    3.0
    ]
   },
   {
@@ -782,15 +743,15 @@
    "proveedor": true,
    "vendido_dic_anterior": 37,
    "perdido_dic_anterior": 1.0,
-   "meta": 42,
-   "meta_vit": 27,
-   "meta_pat": 15,
+   "meta": 27,
+   "meta_vit": 17,
+   "meta_pat": 10,
    "meta_tramo": [
-    1.1,
-    4.5,
-    11.4,
-    20.4,
-    4.5
+    0.8,
+    3.4,
+    8.6,
+    11.3,
+    3.4
    ]
   },
   {
@@ -801,15 +762,15 @@
    "proveedor": false,
    "vendido_dic_anterior": 32,
    "perdido_dic_anterior": 4.8,
-   "meta": 41,
-   "meta_vit": 26,
-   "meta_pat": 15,
+   "meta": 23,
+   "meta_vit": 15,
+   "meta_pat": 8,
    "meta_tramo": [
     0.0,
     0.0,
-    6.4,
-    29.5,
-    5.1
+    4.8,
+    14.1,
+    3.8
    ],
    "cocinero": "JESÚS"
   },
@@ -821,15 +782,15 @@
    "proveedor": false,
    "vendido_dic_anterior": 34,
    "perdido_dic_anterior": 2.5,
-   "meta": 41,
-   "meta_vit": 22,
-   "meta_pat": 19,
+   "meta": 33,
+   "meta_vit": 18,
+   "meta_pat": 15,
    "meta_tramo": [
-    8.4,
+    6.3,
+    2.7,
     3.6,
-    4.8,
-    14.5,
-    9.6
+    12.9,
+    7.2
    ]
   },
   {
@@ -840,15 +801,15 @@
    "proveedor": false,
    "vendido_dic_anterior": 35,
    "perdido_dic_anterior": 0.5,
-   "meta": 40,
-   "meta_vit": 22,
-   "meta_pat": 18,
+   "meta": 25,
+   "meta_vit": 14,
+   "meta_pat": 11,
    "meta_tramo": [
-    5.7,
-    5.7,
-    9.1,
-    12.6,
-    6.9
+    4.3,
+    4.3,
+    6.8,
+    4.5,
+    5.2
    ]
   },
   {
@@ -859,15 +820,15 @@
    "proveedor": false,
    "vendido_dic_anterior": 40,
    "perdido_dic_anterior": 0,
-   "meta": 40,
-   "meta_vit": 30,
-   "meta_pat": 10,
+   "meta": 22,
+   "meta_vit": 16,
+   "meta_pat": 6,
    "meta_tramo": [
     0.0,
-    2.0,
-    10.0,
-    24.0,
-    4.0
+    1.5,
+    7.5,
+    10.1,
+    3.0
    ],
    "cocinero": "ADRIANA"
   },
@@ -879,36 +840,16 @@
    "proveedor": true,
    "vendido_dic_anterior": 35,
    "perdido_dic_anterior": 0.5,
-   "meta": 40,
-   "meta_vit": 25,
-   "meta_pat": 15,
-   "meta_tramo": [
-    4.6,
-    1.1,
-    8.0,
-    18.3,
-    8.0
-   ]
-  },
-  {
-   "sku": "AR",
-   "nombre": "ARROZ ROJO",
-   "categoria": "PLATOS DE FONDO",
-   "navidad": true,
-   "proveedor": false,
-   "vendido_dic_anterior": 37,
-   "perdido_dic_anterior": 0,
    "meta": 37,
-   "meta_vit": 32,
-   "meta_pat": 5,
+   "meta_vit": 23,
+   "meta_pat": 14,
    "meta_tramo": [
-    0.0,
-    0.0,
-    2.0,
-    32.0,
-    3.0
-   ],
-   "cocinero": "CÉSAR"
+    3.4,
+    0.8,
+    6.0,
+    20.6,
+    6.0
+   ]
   },
   {
    "sku": "CP",
@@ -918,15 +859,15 @@
    "proveedor": false,
    "vendido_dic_anterior": 36,
    "perdido_dic_anterior": 0,
-   "meta": 36,
-   "meta_vit": 25,
-   "meta_pat": 11,
+   "meta": 29,
+   "meta_vit": 20,
+   "meta_pat": 9,
    "meta_tramo": [
-    3.0,
-    2.0,
-    7.0,
-    16.0,
-    8.0
+    2.2,
+    1.5,
+    5.2,
+    14.0,
+    6.0
    ]
   },
   {
@@ -937,15 +878,15 @@
    "proveedor": false,
    "vendido_dic_anterior": 28,
    "perdido_dic_anterior": 4.6,
-   "meta": 36,
-   "meta_vit": 13,
-   "meta_pat": 23,
+   "meta": 28,
+   "meta_vit": 10,
+   "meta_pat": 18,
    "meta_tramo": [
-    1.3,
-    2.6,
+    1.0,
+    2.0,
     0.0,
-    24.4,
-    7.7
+    19.5,
+    5.8
    ]
   },
   {
@@ -956,15 +897,15 @@
    "proveedor": false,
    "vendido_dic_anterior": 22,
    "perdido_dic_anterior": 10.0,
-   "meta": 36,
-   "meta_vit": 15,
-   "meta_pat": 21,
+   "meta": 28,
+   "meta_vit": 12,
+   "meta_pat": 16,
    "meta_tramo": [
-    18.0,
-    1.6,
-    3.3,
-    11.5,
-    1.6
+    13.5,
+    1.2,
+    2.5,
+    9.1,
+    1.2
    ]
   },
   {
@@ -975,15 +916,15 @@
    "proveedor": false,
    "vendido_dic_anterior": 34,
    "perdido_dic_anterior": 0,
-   "meta": 34,
-   "meta_vit": 11,
-   "meta_pat": 23,
+   "meta": 26,
+   "meta_vit": 8,
+   "meta_pat": 18,
    "meta_tramo": [
-    1.0,
-    6.0,
-    3.0,
-    16.0,
-    8.0
+    0.8,
+    4.5,
+    2.2,
+    12.8,
+    6.0
    ]
   },
   {
@@ -994,15 +935,15 @@
    "proveedor": false,
    "vendido_dic_anterior": 29,
    "perdido_dic_anterior": 0.4,
-   "meta": 33,
-   "meta_vit": 33,
+   "meta": 20,
+   "meta_vit": 20,
    "meta_pat": 0,
    "meta_tramo": [
     0.0,
-    1.1,
-    6.8,
-    22.8,
-    2.3
+    0.8,
+    5.1,
+    12.0,
+    1.7
    ],
    "cocinero": "ADRIANA"
   },
@@ -1014,34 +955,15 @@
    "proveedor": true,
    "vendido_dic_anterior": 29,
    "perdido_dic_anterior": 0.5,
-   "meta": 33,
-   "meta_vit": 16,
-   "meta_pat": 17,
+   "meta": 26,
+   "meta_vit": 13,
+   "meta_pat": 13,
    "meta_tramo": [
-    6.8,
-    1.1,
-    2.3,
-    12.5,
-    10.2
-   ]
-  },
-  {
-   "sku": "GALETTE",
-   "nombre": "GALETTE CAPRESSE",
-   "categoria": "APERITIVOS",
-   "navidad": true,
-   "proveedor": true,
-   "vendido_dic_anterior": 27,
-   "perdido_dic_anterior": 3.0,
-   "meta": 33,
-   "meta_vit": 23,
-   "meta_pat": 10,
-   "meta_tramo": [
-    0.0,
-    1.2,
-    2.4,
-    29.3,
-    0.0
+    5.1,
+    0.8,
+    1.7,
+    10.4,
+    7.6
    ]
   },
   {
@@ -1052,15 +974,15 @@
    "proveedor": false,
    "vendido_dic_anterior": 32,
    "perdido_dic_anterior": 0,
-   "meta": 32,
-   "meta_vit": 32,
+   "meta": 25,
+   "meta_vit": 25,
    "meta_pat": 0,
    "meta_tramo": [
     0.0,
     0.0,
-    7.0,
-    24.0,
-    1.0
+    5.2,
+    18.9,
+    0.8
    ],
    "cocinero": "ADRIANA"
   },
@@ -1072,15 +994,15 @@
    "proveedor": true,
    "vendido_dic_anterior": 27,
    "perdido_dic_anterior": 2.0,
-   "meta": 32,
-   "meta_vit": 4,
-   "meta_pat": 28,
+   "meta": 24,
+   "meta_vit": 3,
+   "meta_pat": 21,
    "meta_tramo": [
-    3.6,
-    2.4,
-    15.4,
-    8.3,
-    2.4
+    2.7,
+    1.8,
+    11.6,
+    6.2,
+    1.8
    ]
   },
   {
@@ -1091,15 +1013,15 @@
    "proveedor": false,
    "vendido_dic_anterior": 22,
    "perdido_dic_anterior": 5.4,
-   "meta": 31,
-   "meta_vit": 17,
-   "meta_pat": 14,
+   "meta": 25,
+   "meta_vit": 14,
+   "meta_pat": 11,
    "meta_tramo": [
-    4.2,
-    4.2,
-    9.9,
-    8.5,
-    4.2
+    3.2,
+    3.2,
+    7.4,
+    7.9,
+    3.2
    ]
   },
   {
@@ -1110,15 +1032,15 @@
    "proveedor": true,
    "vendido_dic_anterior": 25,
    "perdido_dic_anterior": 1.8,
-   "meta": 30,
-   "meta_vit": 7,
-   "meta_pat": 23,
+   "meta": 23,
+   "meta_vit": 5,
+   "meta_pat": 18,
    "meta_tramo": [
-    6.0,
-    2.4,
-    3.6,
-    14.4,
-    3.6
+    4.5,
+    1.8,
+    2.7,
+    11.1,
+    2.7
    ]
   },
   {
@@ -1129,15 +1051,15 @@
    "proveedor": true,
    "vendido_dic_anterior": 29,
    "perdido_dic_anterior": 0,
-   "meta": 29,
-   "meta_vit": 14,
-   "meta_pat": 15,
+   "meta": 23,
+   "meta_vit": 11,
+   "meta_pat": 12,
    "meta_tramo": [
     0.0,
-    3.0,
-    1.0,
-    16.0,
-    9.0
+    2.2,
+    0.8,
+    13.0,
+    6.8
    ]
   },
   {
@@ -1148,15 +1070,15 @@
    "proveedor": false,
    "vendido_dic_anterior": 22,
    "perdido_dic_anterior": 4.1,
-   "meta": 29,
-   "meta_vit": 14,
-   "meta_pat": 15,
+   "meta": 22,
+   "meta_vit": 11,
+   "meta_pat": 11,
    "meta_tramo": [
-    6.6,
-    2.6,
-    7.9,
-    10.5,
-    1.3
+    4.9,
+    2.0,
+    5.9,
+    8.1,
+    1.0
    ]
   },
   {
@@ -1167,15 +1089,15 @@
    "proveedor": true,
    "vendido_dic_anterior": 0,
    "perdido_dic_anterior": 0,
-   "meta": 28,
+   "meta": 21,
    "meta_vit": 0,
-   "meta_pat": 28,
+   "meta_pat": 21,
    "meta_tramo": [
-    3.6,
-    3.2,
-    5.0,
-    12.5,
-    3.7
+    2.7,
+    2.4,
+    3.8,
+    9.4,
+    2.8
    ]
   },
   {
@@ -1186,14 +1108,14 @@
    "proveedor": true,
    "vendido_dic_anterior": 15,
    "perdido_dic_anterior": 9.6,
-   "meta": 28,
-   "meta_vit": 12,
-   "meta_pat": 16,
+   "meta": 22,
+   "meta_vit": 9,
+   "meta_pat": 13,
    "meta_tramo": [
-    3.7,
-    7.5,
-    7.5,
-    9.3,
+    2.8,
+    5.6,
+    5.6,
+    8.2,
     0.0
    ]
   },
@@ -1205,15 +1127,15 @@
    "proveedor": true,
    "vendido_dic_anterior": 13,
    "perdido_dic_anterior": 11.5,
-   "meta": 27,
-   "meta_vit": 4,
-   "meta_pat": 23,
+   "meta": 21,
+   "meta_vit": 3,
+   "meta_pat": 18,
    "meta_tramo": [
-    3.5,
-    3.1,
-    4.8,
-    12.1,
-    3.5
+    2.6,
+    2.3,
+    3.6,
+    9.8,
+    2.6
    ]
   },
   {
@@ -1224,15 +1146,15 @@
    "proveedor": false,
    "vendido_dic_anterior": 16,
    "perdido_dic_anterior": 7.1,
-   "meta": 26,
-   "meta_vit": 15,
-   "meta_pat": 11,
+   "meta": 20,
+   "meta_vit": 12,
+   "meta_pat": 8,
    "meta_tramo": [
-    8.1,
-    1.6,
-    1.6,
-    8.1,
-    6.5
+    6.1,
+    1.2,
+    1.2,
+    6.3,
+    4.9
    ]
   },
   {
@@ -1243,15 +1165,15 @@
    "proveedor": false,
    "vendido_dic_anterior": 0,
    "perdido_dic_anterior": 0,
-   "meta": 26,
-   "meta_vit": 17,
-   "meta_pat": 9,
+   "meta": 19,
+   "meta_vit": 12,
+   "meta_pat": 7,
    "meta_tramo": [
-    3.3,
-    3.0,
-    4.6,
-    11.6,
-    3.4
+    2.5,
+    2.2,
+    3.4,
+    8.7,
+    2.5
    ],
    "cocinero": "JESÚS"
   },
@@ -1263,15 +1185,15 @@
    "proveedor": false,
    "vendido_dic_anterior": 15,
    "perdido_dic_anterior": 8.4,
-   "meta": 26,
-   "meta_vit": 9,
-   "meta_pat": 17,
+   "meta": 20,
+   "meta_vit": 7,
+   "meta_pat": 13,
    "meta_tramo": [
-    6.9,
-    0.0,
     5.2,
-    12.1,
-    1.7
+    0.0,
+    3.9,
+    9.6,
+    1.3
    ]
   },
   {
@@ -1282,15 +1204,15 @@
    "proveedor": false,
    "vendido_dic_anterior": 20,
    "perdido_dic_anterior": 2.9,
-   "meta": 26,
-   "meta_vit": 7,
-   "meta_pat": 19,
+   "meta": 29,
+   "meta_vit": 8,
+   "meta_pat": 21,
    "meta_tramo": [
-    7.8,
-    3.9,
-    2.6,
-    7.8,
-    3.9
+    5.8,
+    2.9,
+    2.0,
+    15.0,
+    2.9
    ]
   },
   {
@@ -1301,15 +1223,15 @@
    "proveedor": false,
    "vendido_dic_anterior": 11,
    "perdido_dic_anterior": 12.5,
-   "meta": 26,
-   "meta_vit": 11,
-   "meta_pat": 15,
+   "meta": 19,
+   "meta_vit": 8,
+   "meta_pat": 11,
    "meta_tramo": [
-    3.3,
-    3.0,
-    4.6,
-    11.6,
-    3.4
+    2.5,
+    2.2,
+    3.4,
+    8.7,
+    2.5
    ]
   },
   {
@@ -1320,15 +1242,15 @@
    "proveedor": false,
    "vendido_dic_anterior": 25,
    "perdido_dic_anterior": 0,
-   "meta": 25,
-   "meta_vit": 17,
+   "meta": 26,
+   "meta_vit": 18,
    "meta_pat": 8,
    "meta_tramo": [
     0.0,
-    0.0,
-    6.0,
-    16.0,
-    3.0
+    2,
+    4.5,
+    17.2,
+    2.2
    ],
    "cocinero": "CÉSAR"
   },
@@ -1340,14 +1262,14 @@
    "proveedor": false,
    "vendido_dic_anterior": 22,
    "perdido_dic_anterior": 0.5,
-   "meta": 25,
-   "meta_vit": 9,
-   "meta_pat": 16,
+   "meta": 19,
+   "meta_vit": 7,
+   "meta_pat": 12,
    "meta_tramo": [
-    2.3,
-    2.3,
-    8.0,
-    12.5,
+    1.7,
+    1.7,
+    6.0,
+    9.6,
     0.0
    ]
   },
@@ -1359,14 +1281,14 @@
    "proveedor": false,
    "vendido_dic_anterior": 24,
    "perdido_dic_anterior": 0,
-   "meta": 24,
-   "meta_vit": 24,
+   "meta": 11,
+   "meta_vit": 11,
    "meta_pat": 0,
    "meta_tramo": [
     0.0,
-    1.0,
-    5.0,
-    18.0,
+    0.8,
+    3.8,
+    6.7,
     0.0
    ],
    "cocinero": "CÉSAR"
@@ -1379,15 +1301,15 @@
    "proveedor": false,
    "vendido_dic_anterior": 12,
    "perdido_dic_anterior": 9.5,
-   "meta": 24,
-   "meta_vit": 10,
-   "meta_pat": 14,
+   "meta": 18,
+   "meta_vit": 8,
+   "meta_pat": 10,
    "meta_tramo": [
-    3.1,
-    2.8,
-    4.3,
-    10.8,
-    3.1
+    2.3,
+    2.1,
+    3.2,
+    8.4,
+    2.3
    ]
   },
   {
@@ -1398,15 +1320,15 @@
    "proveedor": false,
    "vendido_dic_anterior": 12,
    "perdido_dic_anterior": 9.2,
-   "meta": 24,
-   "meta_vit": 11,
-   "meta_pat": 13,
+   "meta": 19,
+   "meta_vit": 9,
+   "meta_pat": 10,
    "meta_tramo": [
-    3.1,
-    2.8,
-    4.3,
-    10.8,
-    3.1
+    2.3,
+    2.1,
+    3.2,
+    8.6,
+    2.3
    ]
   },
   {
@@ -1417,15 +1339,15 @@
    "proveedor": false,
    "vendido_dic_anterior": 12,
    "perdido_dic_anterior": 8.8,
-   "meta": 23,
-   "meta_vit": 16,
-   "meta_pat": 7,
+   "meta": 18,
+   "meta_vit": 13,
+   "meta_pat": 5,
    "meta_tramo": [
-    2.9,
-    2.7,
-    4.1,
-    10.3,
-    3.0
+    2.2,
+    2.0,
+    3.1,
+    8.2,
+    2.2
    ]
   },
   {
@@ -1436,15 +1358,15 @@
    "proveedor": true,
    "vendido_dic_anterior": 19,
    "perdido_dic_anterior": 0.5,
-   "meta": 22,
-   "meta_vit": 10,
-   "meta_pat": 12,
+   "meta": 18,
+   "meta_vit": 8,
+   "meta_pat": 10,
    "meta_tramo": [
-    5.8,
-    4.6,
-    1.2,
-    8.1,
-    2.3
+    4.3,
+    3.4,
+    0.9,
+    7.3,
+    1.7
    ]
   },
   {
@@ -1455,15 +1377,15 @@
    "proveedor": false,
    "vendido_dic_anterior": 12,
    "perdido_dic_anterior": 6.9,
-   "meta": 21,
-   "meta_vit": 13,
-   "meta_pat": 8,
+   "meta": 16,
+   "meta_vit": 10,
+   "meta_pat": 6,
    "meta_tramo": [
-    2.7,
-    2.4,
-    3.7,
-    9.4,
-    2.7
+    2.0,
+    1.8,
+    2.8,
+    7.1,
+    2.0
    ]
   },
   {
@@ -1474,14 +1396,14 @@
    "proveedor": false,
    "vendido_dic_anterior": 16,
    "perdido_dic_anterior": 2.4,
-   "meta": 21,
-   "meta_vit": 9,
-   "meta_pat": 12,
+   "meta": 16,
+   "meta_vit": 7,
+   "meta_pat": 9,
    "meta_tramo": [
-    2.6,
-    6.6,
-    5.2,
-    6.6,
+    2.0,
+    4.9,
+    3.9,
+    5.4,
     0.0
    ]
   },
@@ -1493,15 +1415,15 @@
    "proveedor": false,
    "vendido_dic_anterior": 0,
    "perdido_dic_anterior": 0,
-   "meta": 20,
-   "meta_vit": 17,
-   "meta_pat": 3,
+   "meta": 39,
+   "meta_vit": 33,
+   "meta_pat": 6,
    "meta_tramo": [
+    2.0,
+    2,
     2.6,
-    2.3,
-    3.5,
-    9.0,
-    2.6
+    30.7,
+    2.0
    ]
   },
   {
@@ -1512,15 +1434,15 @@
    "proveedor": false,
    "vendido_dic_anterior": 10,
    "perdido_dic_anterior": 7.8,
-   "meta": 20,
-   "meta_vit": 16,
-   "meta_pat": 4,
+   "meta": 16,
+   "meta_vit": 13,
+   "meta_pat": 3,
    "meta_tramo": [
+    2.0,
+    1.7,
     2.6,
-    2.3,
-    3.5,
-    9.0,
-    2.6
+    7.2,
+    2.0
    ]
   },
   {
@@ -1531,15 +1453,15 @@
    "proveedor": true,
    "vendido_dic_anterior": 16,
    "perdido_dic_anterior": 0.5,
-   "meta": 19,
+   "meta": 15,
    "meta_vit": 0,
-   "meta_pat": 19,
+   "meta_pat": 15,
    "meta_tramo": [
-    1.2,
-    2.4,
-    9.5,
-    3.6,
-    2.4
+    0.9,
+    1.8,
+    7.1,
+    3,
+    1.8
    ]
   },
   {
@@ -1550,15 +1472,15 @@
    "proveedor": true,
    "vendido_dic_anterior": 19,
    "perdido_dic_anterior": 0,
-   "meta": 19,
-   "meta_vit": 12,
-   "meta_pat": 7,
+   "meta": 14,
+   "meta_vit": 9,
+   "meta_pat": 5,
    "meta_tramo": [
-    4.0,
-    1.0,
-    2.0,
-    8.0,
-    4.0
+    3.0,
+    0.8,
+    1.5,
+    6.0,
+    3.0
    ]
   },
   {
@@ -1569,15 +1491,15 @@
    "proveedor": true,
    "vendido_dic_anterior": 17,
    "perdido_dic_anterior": 0.1,
-   "meta": 19,
-   "meta_vit": 7,
-   "meta_pat": 12,
+   "meta": 14,
+   "meta_vit": 5,
+   "meta_pat": 9,
    "meta_tramo": [
-    2.2,
-    2.2,
-    4.5,
-    4.5,
-    5.6
+    1.7,
+    1.7,
+    3.4,
+    3.4,
+    4.2
    ]
   },
   {
@@ -1588,15 +1510,15 @@
    "proveedor": true,
    "vendido_dic_anterior": 7,
    "perdido_dic_anterior": 9.6,
-   "meta": 19,
-   "meta_vit": 7,
-   "meta_pat": 12,
+   "meta": 14,
+   "meta_vit": 5,
+   "meta_pat": 9,
    "meta_tramo": [
-    2.4,
-    2.2,
-    3.4,
-    8.5,
-    2.5
+    1.8,
+    1.7,
+    2.5,
+    6.4,
+    1.9
    ]
   },
   {
@@ -1607,15 +1529,15 @@
    "proveedor": false,
    "vendido_dic_anterior": 8,
    "perdido_dic_anterior": 9.1,
-   "meta": 19,
-   "meta_vit": 6,
-   "meta_pat": 13,
+   "meta": 14,
+   "meta_vit": 4,
+   "meta_pat": 10,
    "meta_tramo": [
-    2.4,
-    2.2,
-    3.4,
-    8.5,
-    2.5
+    1.8,
+    1.7,
+    2.5,
+    6.4,
+    1.9
    ]
   },
   {
@@ -1626,15 +1548,15 @@
    "proveedor": true,
    "vendido_dic_anterior": 16,
    "perdido_dic_anterior": 0.3,
-   "meta": 18,
-   "meta_vit": 10,
-   "meta_pat": 8,
+   "meta": 14,
+   "meta_vit": 8,
+   "meta_pat": 6,
    "meta_tramo": [
-    1.1,
-    1.1,
-    1.1,
-    10.1,
-    4.5
+    0.8,
+    0.8,
+    0.8,
+    8.6,
+    3.4
    ]
   },
   {
@@ -1645,15 +1567,15 @@
    "proveedor": false,
    "vendido_dic_anterior": 0,
    "perdido_dic_anterior": 0,
-   "meta": 17,
-   "meta_vit": 8,
-   "meta_pat": 9,
+   "meta": 15,
+   "meta_vit": 7,
+   "meta_pat": 8,
    "meta_tramo": [
+    1.7,
+    1.5,
     2.2,
-    2.0,
-    3.0,
-    7.6,
-    2.2
+    8.1,
+    1.7
    ]
   },
   {
@@ -1664,15 +1586,15 @@
    "proveedor": true,
    "vendido_dic_anterior": 0,
    "perdido_dic_anterior": 0,
-   "meta": 17,
+   "meta": 13,
    "meta_vit": 0,
-   "meta_pat": 17,
+   "meta_pat": 13,
    "meta_tramo": [
+    1.7,
+    1.5,
     2.2,
-    2.0,
-    3.0,
-    7.6,
-    2.2
+    5.7,
+    1.7
    ]
   },
   {
@@ -1683,15 +1605,15 @@
    "proveedor": true,
    "vendido_dic_anterior": 13,
    "perdido_dic_anterior": 1.0,
-   "meta": 16,
-   "meta_vit": 8,
-   "meta_pat": 8,
+   "meta": 12,
+   "meta_vit": 6,
+   "meta_pat": 6,
    "meta_tramo": [
-    2.0,
-    1.9,
-    2.8,
-    7.2,
-    2.1
+    1.5,
+    1.4,
+    2.1,
+    5.7,
+    1.6
    ]
   },
   {
@@ -1702,15 +1624,15 @@
    "proveedor": false,
    "vendido_dic_anterior": 10,
    "perdido_dic_anterior": 4.0,
-   "meta": 16,
-   "meta_vit": 5,
-   "meta_pat": 11,
+   "meta": 12,
+   "meta_vit": 4,
+   "meta_pat": 8,
    "meta_tramo": [
-    2.0,
-    1.9,
-    2.8,
-    7.2,
-    2.1
+    1.5,
+    1.4,
+    2.1,
+    5.7,
+    1.6
    ]
   },
   {
@@ -1721,15 +1643,15 @@
    "proveedor": false,
    "vendido_dic_anterior": 11,
    "perdido_dic_anterior": 2.7,
-   "meta": 16,
-   "meta_vit": 7,
-   "meta_pat": 9,
+   "meta": 13,
+   "meta_vit": 6,
+   "meta_pat": 7,
    "meta_tramo": [
-    2.0,
-    1.9,
-    2.8,
-    7.2,
-    2.1
+    1.5,
+    1.4,
+    2.1,
+    6.2,
+    1.6
    ]
   },
   {
@@ -1740,15 +1662,15 @@
    "proveedor": true,
    "vendido_dic_anterior": 0,
    "perdido_dic_anterior": 0,
-   "meta": 14,
-   "meta_vit": 8,
-   "meta_pat": 6,
+   "meta": 10,
+   "meta_vit": 6,
+   "meta_pat": 4,
    "meta_tramo": [
-    1.8,
-    1.6,
-    2.5,
-    6.3,
-    1.8
+    1.4,
+    1.2,
+    1.9,
+    4.7,
+    1.4
    ]
   },
   {
@@ -1759,15 +1681,15 @@
    "proveedor": true,
    "vendido_dic_anterior": 9,
    "perdido_dic_anterior": 2.3,
-   "meta": 13,
+   "meta": 10,
    "meta_vit": 2,
-   "meta_pat": 11,
+   "meta_pat": 8,
    "meta_tramo": [
+    1.3,
+    1.1,
     1.7,
-    1.5,
-    2.3,
-    5.8,
-    1.7
+    4.3,
+    1.3
    ]
   },
   {
@@ -1778,15 +1700,15 @@
    "proveedor": false,
    "vendido_dic_anterior": 10,
    "perdido_dic_anterior": 1.3,
-   "meta": 13,
-   "meta_vit": 4,
-   "meta_pat": 9,
+   "meta": 10,
+   "meta_vit": 3,
+   "meta_pat": 7,
    "meta_tramo": [
+    1.3,
+    1.1,
     1.7,
-    1.5,
-    2.3,
-    5.8,
-    1.7
+    4.3,
+    1.3
    ]
   },
   {
@@ -1797,15 +1719,15 @@
    "proveedor": false,
    "vendido_dic_anterior": 8,
    "perdido_dic_anterior": 2.5,
-   "meta": 12,
-   "meta_vit": 7,
-   "meta_pat": 5,
+   "meta": 10,
+   "meta_vit": 6,
+   "meta_pat": 4,
    "meta_tramo": [
-    1.5,
-    1.4,
-    2.1,
-    5.4,
-    1.6
+    1.1,
+    1.0,
+    1.6,
+    4.6,
+    1.2
    ]
   },
   {
@@ -1816,15 +1738,15 @@
    "proveedor": true,
    "vendido_dic_anterior": 8,
    "perdido_dic_anterior": 2.7,
-   "meta": 12,
+   "meta": 9,
    "meta_vit": 2,
-   "meta_pat": 10,
+   "meta_pat": 7,
    "meta_tramo": [
-    1.5,
-    1.4,
-    2.1,
-    5.4,
-    1.6
+    1.1,
+    1.0,
+    1.6,
+    4.1,
+    1.2
    ]
   },
   {
@@ -1835,15 +1757,15 @@
    "proveedor": true,
    "vendido_dic_anterior": 7,
    "perdido_dic_anterior": 2.2,
-   "meta": 11,
-   "meta_vit": 5,
-   "meta_pat": 6,
+   "meta": 9,
+   "meta_vit": 4,
+   "meta_pat": 5,
    "meta_tramo": [
-    1.4,
-    1.3,
-    2.0,
-    4.9,
-    1.4
+    1.0,
+    1.0,
+    1.5,
+    4.2,
+    1.0
    ]
   },
   {
@@ -1854,15 +1776,15 @@
    "proveedor": false,
    "vendido_dic_anterior": 6,
    "perdido_dic_anterior": 2.5,
-   "meta": 10,
+   "meta": 8,
    "meta_vit": 1,
-   "meta_pat": 9,
+   "meta_pat": 7,
    "meta_tramo": [
-    1.3,
-    1.2,
-    1.8,
-    4.5,
-    1.3
+    1.0,
+    0.9,
+    1.4,
+    3.4,
+    1.0
    ]
   },
   {
@@ -1873,15 +1795,15 @@
    "proveedor": true,
    "vendido_dic_anterior": 8,
    "perdido_dic_anterior": 0.3,
-   "meta": 10,
-   "meta_vit": 3,
-   "meta_pat": 7,
+   "meta": 8,
+   "meta_vit": 2,
+   "meta_pat": 6,
    "meta_tramo": [
-    1.3,
-    1.2,
-    1.8,
-    4.5,
-    1.3
+    1.0,
+    0.9,
+    1.4,
+    3.4,
+    1.0
    ]
   },
   {
@@ -1892,15 +1814,15 @@
    "proveedor": true,
    "vendido_dic_anterior": 10,
    "perdido_dic_anterior": 0,
-   "meta": 10,
+   "meta": 8,
    "meta_vit": 0,
-   "meta_pat": 10,
+   "meta_pat": 8,
    "meta_tramo": [
-    1.3,
-    1.2,
-    1.8,
-    4.5,
-    1.3
+    1.0,
+    0.9,
+    1.4,
+    3.4,
+    1.0
    ]
   },
   {
@@ -1911,15 +1833,15 @@
    "proveedor": true,
    "vendido_dic_anterior": 8,
    "perdido_dic_anterior": 0.5,
-   "meta": 10,
-   "meta_vit": 6,
-   "meta_pat": 4,
+   "meta": 8,
+   "meta_vit": 5,
+   "meta_pat": 3,
    "meta_tramo": [
-    1.3,
-    1.2,
-    1.8,
-    4.5,
-    1.3
+    1.0,
+    0.9,
+    1.4,
+    4.1,
+    1.0
    ]
   },
   {
@@ -1930,15 +1852,15 @@
    "proveedor": false,
    "vendido_dic_anterior": 6,
    "perdido_dic_anterior": 1.4,
-   "meta": 9,
-   "meta_vit": 3,
-   "meta_pat": 6,
+   "meta": 7,
+   "meta_vit": 2,
+   "meta_pat": 5,
    "meta_tramo": [
+    0.9,
+    0.8,
     1.2,
-    1.0,
-    1.6,
-    4.0,
-    1.2
+    3.0,
+    0.9
    ]
   },
   {
@@ -1949,15 +1871,15 @@
    "proveedor": true,
    "vendido_dic_anterior": 5,
    "perdido_dic_anterior": 1.6,
-   "meta": 8,
+   "meta": 6,
    "meta_vit": 2,
-   "meta_pat": 6,
+   "meta_pat": 4,
    "meta_tramo": [
+    0.8,
+    0.7,
     1.0,
-    0.9,
-    1.4,
-    3.6,
-    1.0
+    2.7,
+    0.8
    ]
   },
   {
@@ -1968,15 +1890,15 @@
    "proveedor": true,
    "vendido_dic_anterior": 1,
    "perdido_dic_anterior": 4.6,
-   "meta": 7,
+   "meta": 5,
    "meta_vit": 0,
-   "meta_pat": 7,
+   "meta_pat": 5,
    "meta_tramo": [
+    0.7,
+    0.6,
     0.9,
-    0.8,
-    1.2,
-    3.1,
-    0.9
+    2.3,
+    0.7
    ]
   },
   {
@@ -1987,15 +1909,15 @@
    "proveedor": true,
    "vendido_dic_anterior": 3,
    "perdido_dic_anterior": 1.7,
-   "meta": 6,
+   "meta": 5,
    "meta_vit": 0,
-   "meta_pat": 6,
+   "meta_pat": 5,
    "meta_tramo": [
+    0.6,
+    0.5,
     0.8,
-    0.7,
-    1.1,
-    2.7,
-    0.8
+    2.0,
+    0.6
    ]
   },
   {
@@ -2006,15 +1928,15 @@
    "proveedor": true,
    "vendido_dic_anterior": 1,
    "perdido_dic_anterior": 3.3,
-   "meta": 5,
+   "meta": 4,
    "meta_vit": 0,
-   "meta_pat": 5,
+   "meta_pat": 4,
    "meta_tramo": [
-    0.6,
-    0.6,
-    0.9,
-    2.2,
-    0.7
+    0.4,
+    0.4,
+    0.7,
+    1.7,
+    0.5
    ]
   },
   {
@@ -2025,15 +1947,15 @@
    "proveedor": true,
    "vendido_dic_anterior": 0,
    "perdido_dic_anterior": 0,
-   "meta": 3,
+   "meta": 2,
    "meta_vit": 0,
-   "meta_pat": 3,
+   "meta_pat": 2,
    "meta_tramo": [
-    0.4,
     0.3,
-    0.5,
-    1.3,
-    0.4
+    0.2,
+    0.4,
+    1.0,
+    0.3
    ]
   },
   {
@@ -2044,15 +1966,15 @@
    "proveedor": true,
    "vendido_dic_anterior": 1,
    "perdido_dic_anterior": 1.0,
-   "meta": 3,
+   "meta": 2,
    "meta_vit": 0,
-   "meta_pat": 3,
+   "meta_pat": 2,
    "meta_tramo": [
-    0.4,
     0.3,
-    0.5,
-    1.3,
-    0.4
+    0.2,
+    0.4,
+    1.0,
+    0.3
    ]
   },
   {
@@ -2063,15 +1985,15 @@
    "proveedor": true,
    "vendido_dic_anterior": 0,
    "perdido_dic_anterior": 0,
-   "meta": 3,
+   "meta": 2,
    "meta_vit": 0,
-   "meta_pat": 3,
+   "meta_pat": 2,
    "meta_tramo": [
-    0.4,
     0.3,
-    0.5,
-    1.3,
-    0.4
+    0.2,
+    0.4,
+    1.0,
+    0.3
    ]
   },
   {
@@ -2089,9 +2011,169 @@
     0.1,
     0.1,
     0.2,
-    0.4,
+    0.3,
     0.1
    ]
+  },
+  {
+   "sku": "FSP",
+   "nombre": "FILETE SALSA PISTACHO",
+   "categoria": "PLATOS DE FONDO",
+   "navidad": true,
+   "proveedor": false,
+   "vendido_dic_anterior": 0,
+   "perdido_dic_anterior": 0,
+   "meta": 35,
+   "meta_vit": 35,
+   "meta_pat": 0,
+   "meta_tramo": [
+    0.0,
+    0.0,
+    0.0,
+    34.7,
+    0.0
+   ],
+   "nuevo_2026": true
+  },
+  {
+   "sku": "PAH",
+   "nombre": "PAVO AHUMADO",
+   "categoria": "PLATOS DE FONDO",
+   "navidad": true,
+   "proveedor": false,
+   "vendido_dic_anterior": 0,
+   "perdido_dic_anterior": 0,
+   "meta": 41,
+   "meta_vit": 37,
+   "meta_pat": 4,
+   "meta_tramo": [
+    0.0,
+    2.0,
+    2.0,
+    36.6,
+    0.0
+   ],
+   "nuevo_2026": true
+  },
+  {
+   "sku": "VA",
+   "nombre": "VERDURAS ASADAS ENVUELTA EN TOCINO",
+   "categoria": "ACOMPAÑAMIENTO",
+   "navidad": true,
+   "proveedor": false,
+   "vendido_dic_anterior": 0,
+   "perdido_dic_anterior": 0,
+   "meta": 25,
+   "meta_vit": 15,
+   "meta_pat": 10,
+   "meta_tramo": [
+    0.0,
+    3.0,
+    0.0,
+    21.5,
+    0.0
+   ],
+   "nuevo_2026": true
+  },
+  {
+   "sku": "MV",
+   "nombre": "MIX VERDE",
+   "categoria": "ACOMPAÑAMIENTO",
+   "navidad": true,
+   "proveedor": false,
+   "vendido_dic_anterior": 0,
+   "perdido_dic_anterior": 0,
+   "meta": 12,
+   "meta_vit": 12,
+   "meta_pat": 0,
+   "meta_tramo": [
+    0.0,
+    0.0,
+    0.0,
+    12.0,
+    0.0
+   ],
+   "nuevo_2026": true
+  },
+  {
+   "sku": "CXL",
+   "nombre": "CAMARONES XL SALSA CILANTRO AJI VERDE",
+   "categoria": "APERITIVO",
+   "navidad": true,
+   "proveedor": false,
+   "vendido_dic_anterior": 0,
+   "perdido_dic_anterior": 0,
+   "meta": 10,
+   "meta_vit": 9,
+   "meta_pat": 1,
+   "meta_tramo": [
+    0.0,
+    0.0,
+    0.0,
+    9.8,
+    0.0
+   ],
+   "nuevo_2026": true
+  },
+  {
+   "sku": "RQM",
+   "nombre": "ROLLO QUESO CHUTNEY MANGO",
+   "categoria": "APERITIVO",
+   "navidad": true,
+   "proveedor": false,
+   "vendido_dic_anterior": 0,
+   "perdido_dic_anterior": 0,
+   "meta": 41,
+   "meta_vit": 41,
+   "meta_pat": 0,
+   "meta_tramo": [
+    0.0,
+    0.0,
+    0.0,
+    41.2,
+    0.0
+   ],
+   "nuevo_2026": true
+  },
+  {
+   "sku": "PDF",
+   "nombre": "PINCHOS DE FILETE SALSA LOMO SALTADO",
+   "categoria": "APERITIVO",
+   "navidad": true,
+   "proveedor": false,
+   "vendido_dic_anterior": 0,
+   "perdido_dic_anterior": 0,
+   "meta": 17,
+   "meta_vit": 17,
+   "meta_pat": 0,
+   "meta_tramo": [
+    0.0,
+    0.0,
+    0.0,
+    17.2,
+    0.0
+   ],
+   "nuevo_2026": true
   }
- ]
+ ],
+ "excluidos": [
+  {
+   "sku": "AR",
+   "motivo": "no se vende en diciembre 2026 (decidido 2026-12-03)"
+  },
+  {
+   "sku": "EPC",
+   "motivo": "no se vende en diciembre 2026 (decidido 2026-12-03)"
+  },
+  {
+   "sku": "EPL",
+   "motivo": "no se vende en diciembre 2026 (decidido 2026-12-03)"
+  },
+  {
+   "sku": "GALETTE",
+   "motivo": "no se vende en diciembre 2026 (decidido 2026-12-03)"
+  }
+ ],
+ "actualizado": "2026-12-03",
+ "factor_mostrador": 0.75
 }
