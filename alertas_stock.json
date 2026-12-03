@@ -1,40 +1,16 @@
 {
-  "fecha": "2026-12-02",
+  "fecha": "2026-12-03",
   "entradas": [],
   "salidas": [],
   "recepciones": [
     {
-      "sku": "P",
-      "oficina": "VIT",
-      "cantidad": 15.0,
-      "nota": "Recepcion / CRISTIAN LAGOS"
-    },
-    {
-      "sku": "PC",
-      "oficina": "VIT",
-      "cantidad": 6.0,
-      "nota": "Recepcion / CRISTIAN LAGOS"
-    },
-    {
-      "sku": "RB",
-      "oficina": "VIT",
-      "cantidad": 1.0,
-      "nota": "Recepcion / CRISTIAN LAGOS"
-    },
-    {
-      "sku": "CLC",
-      "oficina": "VIT",
-      "cantidad": 11.0,
-      "nota": "Recepcion / CRISTIAN LAGOS"
+      "sku": "TAP",
+      "oficina": "PAT",
+      "cantidad": 2.0,
+      "nota": "Ajuste de Stock: Bernardita  Alamos"
     },
     {
       "sku": "MCJ",
-      "oficina": "VIT",
-      "cantidad": 7.0,
-      "nota": "Recepcion / CRISTIAN LAGOS"
-    },
-    {
-      "sku": "RB",
       "oficina": "VIT",
       "cantidad": 1.0,
       "nota": "Recepcion / CRISTIAN LAGOS"
@@ -46,174 +22,168 @@
       "nota": "Recepcion / CRISTIAN LAGOS"
     },
     {
-      "sku": "MCJ",
-      "oficina": "PAT",
-      "cantidad": 2.0,
+      "sku": "CLC",
+      "oficina": "VIT",
+      "cantidad": 1.0,
       "nota": "Recepcion / CRISTIAN LAGOS"
     },
     {
-      "sku": "MCJ",
-      "oficina": "PAT",
-      "cantidad": 3.0,
-      "nota": "Recepcion / CRISTIAN LAGOS"
-    },
-    {
-      "sku": "MCL",
-      "oficina": "PAT",
-      "cantidad": 3.0,
-      "nota": "Recepcion / CRISTIAN LAGOS"
-    },
-    {
-      "sku": "MCL",
+      "sku": "PCP",
       "oficina": "VIT",
       "cantidad": 2.0,
       "nota": "Recepcion / CRISTIAN LAGOS"
-    },
-    {
-      "sku": "AS",
-      "oficina": "PAT",
-      "cantidad": 2.0,
-      "nota": "Recepcion / YALECI CHIQUINQUIRA"
-    },
-    {
-      "sku": "CLC",
-      "oficina": "PAT",
-      "cantidad": 5.0,
-      "nota": "Recepcion / YALECI CHIQUINQUIRA"
-    },
-    {
-      "sku": "CDM",
-      "oficina": "PAT",
-      "cantidad": 3.0,
-      "nota": "Recepcion / YALECI CHIQUINQUIRA"
-    },
-    {
-      "sku": "FCT",
-      "oficina": "PAT",
-      "cantidad": 1.0,
-      "nota": "Recepcion / YALECI CHIQUINQUIRA"
-    },
-    {
-      "sku": "FC",
-      "oficina": "PAT",
-      "cantidad": 1.0,
-      "nota": "Recepcion / YALECI CHIQUINQUIRA"
-    },
-    {
-      "sku": "LCM",
-      "oficina": "PAT",
-      "cantidad": 3.0,
-      "nota": "Recepcion / YALECI CHIQUINQUIRA"
-    },
-    {
-      "sku": "LR",
-      "oficina": "PAT",
-      "cantidad": 2.0,
-      "nota": "Recepcion / YALECI CHIQUINQUIRA"
-    },
-    {
-      "sku": "MIGNON",
-      "oficina": "PAT",
-      "cantidad": 2.0,
-      "nota": "Recepcion / YALECI CHIQUINQUIRA"
-    },
-    {
-      "sku": "MMR",
-      "oficina": "PAT",
-      "cantidad": 1.0,
-      "nota": "Recepcion / YALECI CHIQUINQUIRA"
-    },
-    {
-      "sku": "PC",
-      "oficina": "PAT",
-      "cantidad": 3.0,
-      "nota": "Recepcion / YALECI CHIQUINQUIRA"
-    },
-    {
-      "sku": "TSA",
-      "oficina": "PAT",
-      "cantidad": 2.0,
-      "nota": "Recepcion / YALECI CHIQUINQUIRA"
-    },
-    {
-      "sku": "TS",
-      "oficina": "PAT",
-      "cantidad": 4.0,
-      "nota": "Recepcion / YALECI CHIQUINQUIRA"
-    },
-    {
-      "sku": "TPU",
-      "oficina": "PAT",
-      "cantidad": 3.0,
-      "nota": "Recepcion / YALECI CHIQUINQUIRA"
-    },
-    {
-      "sku": "THF",
-      "oficina": "PAT",
-      "cantidad": 3.0,
-      "nota": "Recepcion / YALECI CHIQUINQUIRA"
-    },
-    {
-      "sku": "THM",
-      "oficina": "PAT",
-      "cantidad": 1.0,
-      "nota": "Recepcion / YALECI CHIQUINQUIRA"
     },
     {
       "sku": "TFC",
-      "oficina": "PAT",
-      "cantidad": 3.0,
-      "nota": "Recepcion / YALECI CHIQUINQUIRA"
-    },
-    {
-      "sku": "TP",
-      "oficina": "PAT",
-      "cantidad": 2.0,
-      "nota": "Recepcion / YALECI CHIQUINQUIRA"
-    },
-    {
-      "sku": "PN",
       "oficina": "VIT",
-      "cantidad": 4.0,
+      "cantidad": 1.0,
       "nota": "Recepcion / CRISTIAN LAGOS"
     },
     {
-      "sku": "RB",
+      "sku": "BAP",
+      "oficina": "VIT",
+      "cantidad": 16.0,
+      "nota": "Recepcion / CRISTIAN LAGOS"
+    },
+    {
+      "sku": "FCT",
+      "oficina": "VIT",
+      "cantidad": 6.0,
+      "nota": "Recepcion / CRISTIAN LAGOS"
+    },
+    {
+      "sku": "GHD",
+      "oficina": "VIT",
+      "cantidad": 1.0,
+      "nota": "Recepcion / CRISTIAN LAGOS"
+    },
+    {
+      "sku": "HDV",
+      "oficina": "VIT",
+      "cantidad": 7.0,
+      "nota": "Recepcion / CRISTIAN LAGOS"
+    },
+    {
+      "sku": "PAC",
+      "oficina": "VIT",
+      "cantidad": 36.0,
+      "nota": "Recepcion / CRISTIAN LAGOS"
+    },
+    {
+      "sku": "PP",
+      "oficina": "VIT",
+      "cantidad": 2.0,
+      "nota": "Recepcion / CRISTIAN LAGOS"
+    },
+    {
+      "sku": "PC",
+      "oficina": "VIT",
+      "cantidad": 12.0,
+      "nota": "Recepcion / CRISTIAN LAGOS"
+    },
+    {
+      "sku": "MCL",
       "oficina": "VIT",
       "cantidad": 17.0,
       "nota": "Recepcion / CRISTIAN LAGOS"
-    },
-    {
-      "sku": "HDV",
-      "oficina": "VIT",
-      "cantidad": 10.0,
-      "nota": "Recepcion / CRISTIAN LAGOS"
-    },
-    {
-      "sku": "RB",
-      "oficina": "PAT",
-      "cantidad": 7.0,
-      "nota": "Recepcion / YALECI CHIQUINQUIRA"
-    },
-    {
-      "sku": "P",
-      "oficina": "PAT",
-      "cantidad": 5.0,
-      "nota": "Recepcion / YALECI CHIQUINQUIRA"
-    },
-    {
-      "sku": "HDV",
-      "oficina": "PAT",
-      "cantidad": 5.0,
-      "nota": "Recepcion / YALECI CHIQUINQUIRA"
     }
   ],
   "consumos": [
     {
-      "sku": "MCJ",
+      "sku": "TABLAN",
+      "oficina": "PAT",
+      "cantidad": 2.0,
+      "nota": "Ajuste de Stock: Bernardita  Alamos"
+    },
+    {
+      "sku": "TNUEVA",
+      "oficina": "PAT",
+      "cantidad": 2.0,
+      "nota": "Ajuste de Stock: Bernardita  Alamos"
+    },
+    {
+      "sku": "T",
+      "oficina": "PAT",
+      "cantidad": 1.0,
+      "nota": "PEDIDO RETIRADO EN PATAGUAS Y SE BOLETIO EN VITACURA"
+    },
+    {
+      "sku": "CLC",
+      "oficina": "PAT",
+      "cantidad": 1.0,
+      "nota": "PEDIDO RETIRADO EN PATAGUAS Y SE BOLETIO EN VITACURA"
+    },
+    {
+      "sku": "PCP",
+      "oficina": "PAT",
+      "cantidad": 2.0,
+      "nota": "PEDIDO RETIRADO EN PATAGUAS Y SE BOLETIO EN VITACURA"
+    },
+    {
+      "sku": "TFC",
+      "oficina": "PAT",
+      "cantidad": 1.0,
+      "nota": "PEDIDO RETIRADO EN PATAGUAS Y SE BOLETIO EN VITACURA"
+    },
+    {
+      "sku": "GHD",
       "oficina": "VIT",
-      "cantidad": 3.0,
-      "nota": "se enviaron a las pataguas"
+      "cantidad": 1.0,
+      "nota": "PEDIDO VIATCURA"
+    },
+    {
+      "sku": "GHD",
+      "oficina": "PAT",
+      "cantidad": 1.0,
+      "nota": "PEDIDO VITACURA"
+    },
+    {
+      "sku": "CJ",
+      "oficina": "VIT",
+      "cantidad": 2.0,
+      "nota": "VARIOS"
+    },
+    {
+      "sku": "ORZO",
+      "oficina": "VIT",
+      "cantidad": 10.0,
+      "nota": "VARIOS"
+    },
+    {
+      "sku": "PCM",
+      "oficina": "VIT",
+      "cantidad": 2.0,
+      "nota": "VARIOS"
+    },
+    {
+      "sku": "RS",
+      "oficina": "VIT",
+      "cantidad": 1.0,
+      "nota": "VARIOS"
+    },
+    {
+      "sku": "ÑJ",
+      "oficina": "VIT",
+      "cantidad": 1.0,
+      "nota": "VARIOS"
+    },
+    {
+      "sku": "ÑC",
+      "oficina": "VIT",
+      "cantidad": 1.0,
+      "nota": "VARIOS"
+    },
+    {
+      "sku": "TL",
+      "oficina": "VIT",
+      "cantidad": 1.0,
+      "nota": "VARIOS"
+    },
+    {
+      "sku": "LF",
+      "oficina": "VIT",
+      "cantidad": 1.0,
+      "nota": "VARIOS"
     }
   ]
 }
