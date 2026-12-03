@@ -1,5 +1,5 @@
 {
-  "ultimo_update": "2026-12-03T16:12:59",
+  "ultimo_update": "2026-12-03T18:22:59",
   "movimientos": [
     {
       "fecha": "2026-01-02",
@@ -119020,6 +119020,71 @@
       "cantidad": 1.0,
       "doc_id": "C1795",
       "nota": "VARIOS"
+    },
+    {
+      "fecha": "2026-12-03",
+      "sku": "TP",
+      "oficina": "VIT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23014
+    },
+    {
+      "fecha": "2026-12-03",
+      "sku": "RB",
+      "oficina": "VIT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23015
+    },
+    {
+      "fecha": "2026-12-03",
+      "sku": "MCJ",
+      "oficina": "PAT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23012
+    },
+    {
+      "fecha": "2026-12-03",
+      "sku": "TS",
+      "oficina": "PAT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23012
+    },
+    {
+      "fecha": "2026-12-03",
+      "sku": "TLS",
+      "oficina": "PAT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23012
+    },
+    {
+      "fecha": "2026-12-03",
+      "sku": "CP",
+      "oficina": "PAT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23012
+    },
+    {
+      "fecha": "2026-12-03",
+      "sku": "AS",
+      "oficina": "PAT",
+      "tipo": "venta",
+      "cantidad": 2.0,
+      "doc_id": 23013
+    },
+    {
+      "fecha": "2026-12-03",
+      "sku": "THF",
+      "oficina": "VIT",
+      "tipo": "consumo",
+      "cantidad": 1.0,
+      "doc_id": "C1796",
+      "nota": "PEDIDO PATAGUAS"
     }
   ],
   "docs_ignorar": [
@@ -119373,5 +119438,5 @@
     ]
   ],
   "ultima_recepcion_id": 5572,
-  "ultimo_consumo_id": 1795
+  "ultimo_consumo_id": 1796
 }
