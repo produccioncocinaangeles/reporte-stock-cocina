@@ -1,14 +1,7 @@
 {
-  "fecha": "2026-12-03",
+  "fecha": "2026-12-04",
   "entradas": [],
   "salidas": [],
   "recepciones": [],
-  "consumos": [
-    {
-      "sku": "THF",
-      "oficina": "VIT",
-      "cantidad": 1.0,
-      "nota": "PEDIDO PATAGUAS"
-    }
-  ]
+  "consumos": []
 }
