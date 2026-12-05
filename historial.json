@@ -1,5 +1,5 @@
 {
-  "ultimo_update": "2026-12-04T07:57:36",
+  "ultimo_update": "2026-12-05T00:27:09",
   "movimientos": [
     {
       "fecha": "2026-01-02",
@@ -119085,6 +119085,955 @@
       "cantidad": 1.0,
       "doc_id": "C1796",
       "nota": "PEDIDO PATAGUAS"
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "PC",
+      "oficina": "VIT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23016
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "CP",
+      "oficina": "VIT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23016
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "PCP",
+      "oficina": "VIT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23016
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "TLS",
+      "oficina": "VIT",
+      "tipo": "venta",
+      "cantidad": 2.0,
+      "doc_id": 23019
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "TS",
+      "oficina": "VIT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23019
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "CAMA",
+      "oficina": "VIT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23019
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "RB",
+      "oficina": "VIT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23023
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "CM",
+      "oficina": "VIT",
+      "tipo": "venta",
+      "cantidad": 2.0,
+      "doc_id": 23023
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "MIGNON",
+      "oficina": "VIT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23023
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "LS",
+      "oficina": "VIT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23023
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "FC",
+      "oficina": "VIT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23023
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "T",
+      "oficina": "VIT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23024
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "RB",
+      "oficina": "VIT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23024
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "PCP",
+      "oficina": "VIT",
+      "tipo": "venta",
+      "cantidad": 3.0,
+      "doc_id": 23024
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "TSA",
+      "oficina": "VIT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23025
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "PCP",
+      "oficina": "VIT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23027
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "RM",
+      "oficina": "VIT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23028
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "PE",
+      "oficina": "VIT",
+      "tipo": "venta",
+      "cantidad": 3.0,
+      "doc_id": 23031
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "PP",
+      "oficina": "VIT",
+      "tipo": "venta",
+      "cantidad": 3.0,
+      "doc_id": 23031
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "ÑJ",
+      "oficina": "VIT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23031
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "ÑP",
+      "oficina": "VIT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23031
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "CDM",
+      "oficina": "VIT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23034
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "RB",
+      "oficina": "PAT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23017
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "ÑJ",
+      "oficina": "PAT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23018
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "TSA",
+      "oficina": "PAT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23018
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "PCM",
+      "oficina": "PAT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23020
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "ÑJ",
+      "oficina": "PAT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23020
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "MMR",
+      "oficina": "PAT",
+      "tipo": "venta",
+      "cantidad": 2.0,
+      "doc_id": 23020
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "RM",
+      "oficina": "PAT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23021
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "THF",
+      "oficina": "PAT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23021
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "CL",
+      "oficina": "PAT",
+      "tipo": "venta",
+      "cantidad": 2.0,
+      "doc_id": 23022
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "MIGNON",
+      "oficina": "PAT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23026
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "RM",
+      "oficina": "PAT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23026
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "POND",
+      "oficina": "PAT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23026
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "CLC",
+      "oficina": "PAT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23029
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "TLS",
+      "oficina": "PAT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23029
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "FC",
+      "oficina": "PAT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23030
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "CHF",
+      "oficina": "PAT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23030
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "PN",
+      "oficina": "PAT",
+      "tipo": "venta",
+      "cantidad": 2.0,
+      "doc_id": 23032
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "TS",
+      "oficina": "PAT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23033
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "CAMA",
+      "oficina": "VIT",
+      "tipo": "produccion",
+      "cantidad": 10.0,
+      "doc_id": "R5573",
+      "costo": 18000.0,
+      "nota": "Recepcion / CRISTIAN LAGOS"
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "CC",
+      "oficina": "VIT",
+      "tipo": "produccion",
+      "cantidad": 13.0,
+      "doc_id": "R5574",
+      "costo": 52000.0,
+      "nota": "Recepcion / CRISTIAN LAGOS"
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "RS",
+      "oficina": "VIT",
+      "tipo": "produccion",
+      "cantidad": 15.0,
+      "doc_id": "R5575",
+      "costo": 32000.0,
+      "nota": "Recepcion / CRISTIAN LAGOS"
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "POND",
+      "oficina": "PAT",
+      "tipo": "produccion",
+      "cantidad": 1.0,
+      "doc_id": "R5576",
+      "costo": 14000.0,
+      "nota": "Recepcion / CRISTIAN LAGOS"
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "MCL",
+      "oficina": "PAT",
+      "tipo": "produccion",
+      "cantidad": 2.0,
+      "doc_id": "R5577",
+      "costo": 19000.0,
+      "nota": "Recepcion / CRISTIAN LAGOS"
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "LSA",
+      "oficina": "VIT",
+      "tipo": "produccion",
+      "cantidad": 13.0,
+      "doc_id": "R5578",
+      "costo": 0.0,
+      "nota": "Recepcion / CRISTIAN LAGOS"
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "EPC",
+      "oficina": "PAT",
+      "tipo": "produccion",
+      "cantidad": 2.0,
+      "doc_id": "R5579",
+      "costo": 0.0,
+      "nota": "Recepcion / CRISTIAN LAGOS"
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "EC",
+      "oficina": "PAT",
+      "tipo": "produccion",
+      "cantidad": 2.0,
+      "doc_id": "R5579",
+      "costo": 15000.0,
+      "nota": "Recepcion / CRISTIAN LAGOS"
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "P",
+      "oficina": "PAT",
+      "tipo": "consumo",
+      "cantidad": 1.0,
+      "doc_id": "C1797",
+      "nota": "vta sin pack"
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "MCJ",
+      "oficina": "PAT",
+      "tipo": "consumo",
+      "cantidad": 2.0,
+      "doc_id": "C1798",
+      "nota": "eran de loco"
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "CAMA",
+      "oficina": "VIT",
+      "tipo": "consumo",
+      "cantidad": 5.0,
+      "doc_id": "C1799",
+      "nota": "ZAPALLAR"
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "RC",
+      "oficina": "VIT",
+      "tipo": "consumo",
+      "cantidad": 2.0,
+      "doc_id": "C1799",
+      "nota": "ZAPALLAR"
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "TLS",
+      "oficina": "VIT",
+      "tipo": "consumo",
+      "cantidad": 4.0,
+      "doc_id": "C1799",
+      "nota": "ZAPALLAR"
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "MCL",
+      "oficina": "VIT",
+      "tipo": "consumo",
+      "cantidad": 3.0,
+      "doc_id": "C1799",
+      "nota": "ZAPALLAR"
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "CF",
+      "oficina": "VIT",
+      "tipo": "consumo",
+      "cantidad": 3.0,
+      "doc_id": "C1799",
+      "nota": "ZAPALLAR"
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "CL",
+      "oficina": "VIT",
+      "tipo": "consumo",
+      "cantidad": 1.0,
+      "doc_id": "C1799",
+      "nota": "ZAPALLAR"
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "CP",
+      "oficina": "VIT",
+      "tipo": "consumo",
+      "cantidad": 1.0,
+      "doc_id": "C1799",
+      "nota": "ZAPALLAR"
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "PCP",
+      "oficina": "VIT",
+      "tipo": "consumo",
+      "cantidad": 5.0,
+      "doc_id": "C1799",
+      "nota": "ZAPALLAR"
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "CC",
+      "oficina": "VIT",
+      "tipo": "consumo",
+      "cantidad": 1.0,
+      "doc_id": "C1799",
+      "nota": "ZAPALLAR"
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "CLC",
+      "oficina": "VIT",
+      "tipo": "consumo",
+      "cantidad": 2.0,
+      "doc_id": "C1799",
+      "nota": "ZAPALLAR"
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "CJ",
+      "oficina": "VIT",
+      "tipo": "consumo",
+      "cantidad": 1.0,
+      "doc_id": "C1799",
+      "nota": "ZAPALLAR"
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "LM",
+      "oficina": "VIT",
+      "tipo": "consumo",
+      "cantidad": 1.0,
+      "doc_id": "C1799",
+      "nota": "ZAPALLAR"
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "LSA",
+      "oficina": "VIT",
+      "tipo": "consumo",
+      "cantidad": 1.0,
+      "doc_id": "C1799",
+      "nota": "ZAPALLAR"
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "ÑC",
+      "oficina": "VIT",
+      "tipo": "consumo",
+      "cantidad": 1.0,
+      "doc_id": "C1799",
+      "nota": "ZAPALLAR"
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "AS",
+      "oficina": "VIT",
+      "tipo": "consumo",
+      "cantidad": 2.0,
+      "doc_id": "C1799",
+      "nota": "ZAPALLAR"
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "BAP",
+      "oficina": "VIT",
+      "tipo": "consumo",
+      "cantidad": 2.0,
+      "doc_id": "C1799",
+      "nota": "ZAPALLAR"
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "PC",
+      "oficina": "VIT",
+      "tipo": "consumo",
+      "cantidad": 2.0,
+      "doc_id": "C1799",
+      "nota": "ZAPALLAR"
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "PAC",
+      "oficina": "VIT",
+      "tipo": "consumo",
+      "cantidad": 3.0,
+      "doc_id": "C1799",
+      "nota": "ZAPALLAR"
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "FCT",
+      "oficina": "VIT",
+      "tipo": "consumo",
+      "cantidad": 2.0,
+      "doc_id": "C1799",
+      "nota": "ZAPALLAR"
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "MIGNON",
+      "oficina": "VIT",
+      "tipo": "consumo",
+      "cantidad": 3.0,
+      "doc_id": "C1799",
+      "nota": "ZAPALLAR"
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "LS",
+      "oficina": "VIT",
+      "tipo": "consumo",
+      "cantidad": 2.0,
+      "doc_id": "C1799",
+      "nota": "ZAPALLAR"
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "CDL",
+      "oficina": "VIT",
+      "tipo": "consumo",
+      "cantidad": 2.0,
+      "doc_id": "C1799",
+      "nota": "ZAPALLAR"
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "FC",
+      "oficina": "VIT",
+      "tipo": "consumo",
+      "cantidad": 2.0,
+      "doc_id": "C1799",
+      "nota": "ZAPALLAR"
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "PV",
+      "oficina": "VIT",
+      "tipo": "consumo",
+      "cantidad": 1.0,
+      "doc_id": "C1799",
+      "nota": "ZAPALLAR"
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "TBN",
+      "oficina": "VIT",
+      "tipo": "consumo",
+      "cantidad": 2.0,
+      "doc_id": "C1799",
+      "nota": "ZAPALLAR"
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "TCH",
+      "oficina": "VIT",
+      "tipo": "consumo",
+      "cantidad": 1.0,
+      "doc_id": "C1799",
+      "nota": "ZAPALLAR"
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "TMF",
+      "oficina": "VIT",
+      "tipo": "consumo",
+      "cantidad": 1.0,
+      "doc_id": "C1799",
+      "nota": "ZAPALLAR"
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "TP",
+      "oficina": "VIT",
+      "tipo": "consumo",
+      "cantidad": 2.0,
+      "doc_id": "C1799",
+      "nota": "ZAPALLAR"
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "TFC",
+      "oficina": "VIT",
+      "tipo": "consumo",
+      "cantidad": 1.0,
+      "doc_id": "C1799",
+      "nota": "ZAPALLAR"
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "CAMA",
+      "oficina": "VIT",
+      "tipo": "consumo",
+      "cantidad": 5.0,
+      "doc_id": "C1800",
+      "nota": "CACHAGUA"
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "RC",
+      "oficina": "VIT",
+      "tipo": "consumo",
+      "cantidad": 2.0,
+      "doc_id": "C1800",
+      "nota": "CACHAGUA"
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "TLS",
+      "oficina": "VIT",
+      "tipo": "consumo",
+      "cantidad": 4.0,
+      "doc_id": "C1800",
+      "nota": "CACHAGUA"
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "MCL",
+      "oficina": "VIT",
+      "tipo": "consumo",
+      "cantidad": 3.0,
+      "doc_id": "C1800",
+      "nota": "CACHAGUA"
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "CF",
+      "oficina": "VIT",
+      "tipo": "consumo",
+      "cantidad": 3.0,
+      "doc_id": "C1800",
+      "nota": "CACHAGUA"
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "CL",
+      "oficina": "VIT",
+      "tipo": "consumo",
+      "cantidad": 1.0,
+      "doc_id": "C1800",
+      "nota": "CACHAGUA"
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "CP",
+      "oficina": "VIT",
+      "tipo": "consumo",
+      "cantidad": 1.0,
+      "doc_id": "C1800",
+      "nota": "CACHAGUA"
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "PCP",
+      "oficina": "VIT",
+      "tipo": "consumo",
+      "cantidad": 5.0,
+      "doc_id": "C1800",
+      "nota": "CACHAGUA"
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "CC",
+      "oficina": "VIT",
+      "tipo": "consumo",
+      "cantidad": 1.0,
+      "doc_id": "C1800",
+      "nota": "CACHAGUA"
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "CLC",
+      "oficina": "VIT",
+      "tipo": "consumo",
+      "cantidad": 2.0,
+      "doc_id": "C1800",
+      "nota": "CACHAGUA"
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "CJ",
+      "oficina": "VIT",
+      "tipo": "consumo",
+      "cantidad": 1.0,
+      "doc_id": "C1800",
+      "nota": "CACHAGUA"
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "LM",
+      "oficina": "VIT",
+      "tipo": "consumo",
+      "cantidad": 1.0,
+      "doc_id": "C1800",
+      "nota": "CACHAGUA"
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "LSA",
+      "oficina": "VIT",
+      "tipo": "consumo",
+      "cantidad": 1.0,
+      "doc_id": "C1800",
+      "nota": "CACHAGUA"
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "ÑC",
+      "oficina": "VIT",
+      "tipo": "consumo",
+      "cantidad": 1.0,
+      "doc_id": "C1800",
+      "nota": "CACHAGUA"
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "AS",
+      "oficina": "VIT",
+      "tipo": "consumo",
+      "cantidad": 2.0,
+      "doc_id": "C1800",
+      "nota": "CACHAGUA"
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "BAP",
+      "oficina": "VIT",
+      "tipo": "consumo",
+      "cantidad": 2.0,
+      "doc_id": "C1800",
+      "nota": "CACHAGUA"
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "PC",
+      "oficina": "VIT",
+      "tipo": "consumo",
+      "cantidad": 2.0,
+      "doc_id": "C1800",
+      "nota": "CACHAGUA"
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "PAC",
+      "oficina": "VIT",
+      "tipo": "consumo",
+      "cantidad": 3.0,
+      "doc_id": "C1800",
+      "nota": "CACHAGUA"
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "FCT",
+      "oficina": "VIT",
+      "tipo": "consumo",
+      "cantidad": 2.0,
+      "doc_id": "C1800",
+      "nota": "CACHAGUA"
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "MIGNON",
+      "oficina": "VIT",
+      "tipo": "consumo",
+      "cantidad": 3.0,
+      "doc_id": "C1800",
+      "nota": "CACHAGUA"
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "LS",
+      "oficina": "VIT",
+      "tipo": "consumo",
+      "cantidad": 2.0,
+      "doc_id": "C1800",
+      "nota": "CACHAGUA"
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "CDL",
+      "oficina": "VIT",
+      "tipo": "consumo",
+      "cantidad": 2.0,
+      "doc_id": "C1800",
+      "nota": "CACHAGUA"
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "FC",
+      "oficina": "VIT",
+      "tipo": "consumo",
+      "cantidad": 2.0,
+      "doc_id": "C1800",
+      "nota": "CACHAGUA"
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "PV",
+      "oficina": "VIT",
+      "tipo": "consumo",
+      "cantidad": 1.0,
+      "doc_id": "C1800",
+      "nota": "CACHAGUA"
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "TBN",
+      "oficina": "VIT",
+      "tipo": "consumo",
+      "cantidad": 2.0,
+      "doc_id": "C1800",
+      "nota": "CACHAGUA"
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "TCH",
+      "oficina": "VIT",
+      "tipo": "consumo",
+      "cantidad": 1.0,
+      "doc_id": "C1800",
+      "nota": "CACHAGUA"
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "TMF",
+      "oficina": "VIT",
+      "tipo": "consumo",
+      "cantidad": 1.0,
+      "doc_id": "C1800",
+      "nota": "CACHAGUA"
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "TP",
+      "oficina": "VIT",
+      "tipo": "consumo",
+      "cantidad": 2.0,
+      "doc_id": "C1800",
+      "nota": "CACHAGUA"
+    },
+    {
+      "fecha": "2026-12-04",
+      "sku": "TFC",
+      "oficina": "VIT",
+      "tipo": "consumo",
+      "cantidad": 1.0,
+      "doc_id": "C1800",
+      "nota": "CACHAGUA"
+    },
+    {
+      "fecha": "2026-12-05",
+      "sku": "P",
+      "oficina": "PAT",
+      "tipo": "produccion",
+      "cantidad": 1.0,
+      "doc_id": 0,
+      "inferido": true
     }
   ],
   "docs_ignorar": [
@@ -119437,6 +120386,6 @@
       "venta"
     ]
   ],
-  "ultima_recepcion_id": 5572,
-  "ultimo_consumo_id": 1796
+  "ultima_recepcion_id": 5579,
+  "ultimo_consumo_id": 1800
 }

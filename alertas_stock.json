@@ -1,7 +1,423 @@
 {
-  "fecha": "2026-12-04",
-  "entradas": [],
+  "fecha": "2026-12-05",
+  "entradas": [
+    {
+      "sku": "P",
+      "oficina": "PAT",
+      "cantidad": 1.0
+    }
+  ],
   "salidas": [],
-  "recepciones": [],
-  "consumos": []
+  "recepciones": [
+    {
+      "sku": "CAMA",
+      "oficina": "VIT",
+      "cantidad": 10.0,
+      "nota": "Recepcion / CRISTIAN LAGOS"
+    },
+    {
+      "sku": "CC",
+      "oficina": "VIT",
+      "cantidad": 13.0,
+      "nota": "Recepcion / CRISTIAN LAGOS"
+    },
+    {
+      "sku": "RS",
+      "oficina": "VIT",
+      "cantidad": 15.0,
+      "nota": "Recepcion / CRISTIAN LAGOS"
+    },
+    {
+      "sku": "POND",
+      "oficina": "PAT",
+      "cantidad": 1.0,
+      "nota": "Recepcion / CRISTIAN LAGOS"
+    },
+    {
+      "sku": "MCL",
+      "oficina": "PAT",
+      "cantidad": 2.0,
+      "nota": "Recepcion / CRISTIAN LAGOS"
+    },
+    {
+      "sku": "LSA",
+      "oficina": "VIT",
+      "cantidad": 13.0,
+      "nota": "Recepcion / CRISTIAN LAGOS"
+    },
+    {
+      "sku": "EPC",
+      "oficina": "PAT",
+      "cantidad": 2.0,
+      "nota": "Recepcion / CRISTIAN LAGOS"
+    },
+    {
+      "sku": "EC",
+      "oficina": "PAT",
+      "cantidad": 2.0,
+      "nota": "Recepcion / CRISTIAN LAGOS"
+    }
+  ],
+  "consumos": [
+    {
+      "sku": "P",
+      "oficina": "PAT",
+      "cantidad": 1.0,
+      "nota": "vta sin pack"
+    },
+    {
+      "sku": "MCJ",
+      "oficina": "PAT",
+      "cantidad": 2.0,
+      "nota": "eran de loco"
+    },
+    {
+      "sku": "CAMA",
+      "oficina": "VIT",
+      "cantidad": 5.0,
+      "nota": "ZAPALLAR"
+    },
+    {
+      "sku": "RC",
+      "oficina": "VIT",
+      "cantidad": 2.0,
+      "nota": "ZAPALLAR"
+    },
+    {
+      "sku": "TLS",
+      "oficina": "VIT",
+      "cantidad": 4.0,
+      "nota": "ZAPALLAR"
+    },
+    {
+      "sku": "MCL",
+      "oficina": "VIT",
+      "cantidad": 3.0,
+      "nota": "ZAPALLAR"
+    },
+    {
+      "sku": "CF",
+      "oficina": "VIT",
+      "cantidad": 3.0,
+      "nota": "ZAPALLAR"
+    },
+    {
+      "sku": "CL",
+      "oficina": "VIT",
+      "cantidad": 1.0,
+      "nota": "ZAPALLAR"
+    },
+    {
+      "sku": "CP",
+      "oficina": "VIT",
+      "cantidad": 1.0,
+      "nota": "ZAPALLAR"
+    },
+    {
+      "sku": "PCP",
+      "oficina": "VIT",
+      "cantidad": 5.0,
+      "nota": "ZAPALLAR"
+    },
+    {
+      "sku": "CC",
+      "oficina": "VIT",
+      "cantidad": 1.0,
+      "nota": "ZAPALLAR"
+    },
+    {
+      "sku": "CLC",
+      "oficina": "VIT",
+      "cantidad": 2.0,
+      "nota": "ZAPALLAR"
+    },
+    {
+      "sku": "CJ",
+      "oficina": "VIT",
+      "cantidad": 1.0,
+      "nota": "ZAPALLAR"
+    },
+    {
+      "sku": "LM",
+      "oficina": "VIT",
+      "cantidad": 1.0,
+      "nota": "ZAPALLAR"
+    },
+    {
+      "sku": "LSA",
+      "oficina": "VIT",
+      "cantidad": 1.0,
+      "nota": "ZAPALLAR"
+    },
+    {
+      "sku": "ÑC",
+      "oficina": "VIT",
+      "cantidad": 1.0,
+      "nota": "ZAPALLAR"
+    },
+    {
+      "sku": "AS",
+      "oficina": "VIT",
+      "cantidad": 2.0,
+      "nota": "ZAPALLAR"
+    },
+    {
+      "sku": "BAP",
+      "oficina": "VIT",
+      "cantidad": 2.0,
+      "nota": "ZAPALLAR"
+    },
+    {
+      "sku": "PC",
+      "oficina": "VIT",
+      "cantidad": 2.0,
+      "nota": "ZAPALLAR"
+    },
+    {
+      "sku": "PAC",
+      "oficina": "VIT",
+      "cantidad": 3.0,
+      "nota": "ZAPALLAR"
+    },
+    {
+      "sku": "FCT",
+      "oficina": "VIT",
+      "cantidad": 2.0,
+      "nota": "ZAPALLAR"
+    },
+    {
+      "sku": "MIGNON",
+      "oficina": "VIT",
+      "cantidad": 3.0,
+      "nota": "ZAPALLAR"
+    },
+    {
+      "sku": "LS",
+      "oficina": "VIT",
+      "cantidad": 2.0,
+      "nota": "ZAPALLAR"
+    },
+    {
+      "sku": "CDL",
+      "oficina": "VIT",
+      "cantidad": 2.0,
+      "nota": "ZAPALLAR"
+    },
+    {
+      "sku": "FC",
+      "oficina": "VIT",
+      "cantidad": 2.0,
+      "nota": "ZAPALLAR"
+    },
+    {
+      "sku": "PV",
+      "oficina": "VIT",
+      "cantidad": 1.0,
+      "nota": "ZAPALLAR"
+    },
+    {
+      "sku": "TBN",
+      "oficina": "VIT",
+      "cantidad": 2.0,
+      "nota": "ZAPALLAR"
+    },
+    {
+      "sku": "TCH",
+      "oficina": "VIT",
+      "cantidad": 1.0,
+      "nota": "ZAPALLAR"
+    },
+    {
+      "sku": "TMF",
+      "oficina": "VIT",
+      "cantidad": 1.0,
+      "nota": "ZAPALLAR"
+    },
+    {
+      "sku": "TP",
+      "oficina": "VIT",
+      "cantidad": 2.0,
+      "nota": "ZAPALLAR"
+    },
+    {
+      "sku": "TFC",
+      "oficina": "VIT",
+      "cantidad": 1.0,
+      "nota": "ZAPALLAR"
+    },
+    {
+      "sku": "CAMA",
+      "oficina": "VIT",
+      "cantidad": 5.0,
+      "nota": "CACHAGUA"
+    },
+    {
+      "sku": "RC",
+      "oficina": "VIT",
+      "cantidad": 2.0,
+      "nota": "CACHAGUA"
+    },
+    {
+      "sku": "TLS",
+      "oficina": "VIT",
+      "cantidad": 4.0,
+      "nota": "CACHAGUA"
+    },
+    {
+      "sku": "MCL",
+      "oficina": "VIT",
+      "cantidad": 3.0,
+      "nota": "CACHAGUA"
+    },
+    {
+      "sku": "CF",
+      "oficina": "VIT",
+      "cantidad": 3.0,
+      "nota": "CACHAGUA"
+    },
+    {
+      "sku": "CL",
+      "oficina": "VIT",
+      "cantidad": 1.0,
+      "nota": "CACHAGUA"
+    },
+    {
+      "sku": "CP",
+      "oficina": "VIT",
+      "cantidad": 1.0,
+      "nota": "CACHAGUA"
+    },
+    {
+      "sku": "PCP",
+      "oficina": "VIT",
+      "cantidad": 5.0,
+      "nota": "CACHAGUA"
+    },
+    {
+      "sku": "CC",
+      "oficina": "VIT",
+      "cantidad": 1.0,
+      "nota": "CACHAGUA"
+    },
+    {
+      "sku": "CLC",
+      "oficina": "VIT",
+      "cantidad": 2.0,
+      "nota": "CACHAGUA"
+    },
+    {
+      "sku": "CJ",
+      "oficina": "VIT",
+      "cantidad": 1.0,
+      "nota": "CACHAGUA"
+    },
+    {
+      "sku": "LM",
+      "oficina": "VIT",
+      "cantidad": 1.0,
+      "nota": "CACHAGUA"
+    },
+    {
+      "sku": "LSA",
+      "oficina": "VIT",
+      "cantidad": 1.0,
+      "nota": "CACHAGUA"
+    },
+    {
+      "sku": "ÑC",
+      "oficina": "VIT",
+      "cantidad": 1.0,
+      "nota": "CACHAGUA"
+    },
+    {
+      "sku": "AS",
+      "oficina": "VIT",
+      "cantidad": 2.0,
+      "nota": "CACHAGUA"
+    },
+    {
+      "sku": "BAP",
+      "oficina": "VIT",
+      "cantidad": 2.0,
+      "nota": "CACHAGUA"
+    },
+    {
+      "sku": "PC",
+      "oficina": "VIT",
+      "cantidad": 2.0,
+      "nota": "CACHAGUA"
+    },
+    {
+      "sku": "PAC",
+      "oficina": "VIT",
+      "cantidad": 3.0,
+      "nota": "CACHAGUA"
+    },
+    {
+      "sku": "FCT",
+      "oficina": "VIT",
+      "cantidad": 2.0,
+      "nota": "CACHAGUA"
+    },
+    {
+      "sku": "MIGNON",
+      "oficina": "VIT",
+      "cantidad": 3.0,
+      "nota": "CACHAGUA"
+    },
+    {
+      "sku": "LS",
+      "oficina": "VIT",
+      "cantidad": 2.0,
+      "nota": "CACHAGUA"
+    },
+    {
+      "sku": "CDL",
+      "oficina": "VIT",
+      "cantidad": 2.0,
+      "nota": "CACHAGUA"
+    },
+    {
+      "sku": "FC",
+      "oficina": "VIT",
+      "cantidad": 2.0,
+      "nota": "CACHAGUA"
+    },
+    {
+      "sku": "PV",
+      "oficina": "VIT",
+      "cantidad": 1.0,
+      "nota": "CACHAGUA"
+    },
+    {
+      "sku": "TBN",
+      "oficina": "VIT",
+      "cantidad": 2.0,
+      "nota": "CACHAGUA"
+    },
+    {
+      "sku": "TCH",
+      "oficina": "VIT",
+      "cantidad": 1.0,
+      "nota": "CACHAGUA"
+    },
+    {
+      "sku": "TMF",
+      "oficina": "VIT",
+      "cantidad": 1.0,
+      "nota": "CACHAGUA"
+    },
+    {
+      "sku": "TP",
+      "oficina": "VIT",
+      "cantidad": 2.0,
+      "nota": "CACHAGUA"
+    },
+    {
+      "sku": "TFC",
+      "oficina": "VIT",
+      "cantidad": 1.0,
+      "nota": "CACHAGUA"
+    }
+  ]
 }
