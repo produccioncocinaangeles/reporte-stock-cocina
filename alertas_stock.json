@@ -1,44 +1,14 @@
 {
-  "fecha": "2026-12-06",
-  "entradas": [
-    {
-      "sku": "HDV",
-      "oficina": "VIT",
-      "cantidad": 1.0
-    }
-  ],
+  "fecha": "2026-12-07",
+  "entradas": [],
   "salidas": [],
-  "recepciones": [
+  "recepciones": [],
+  "consumos": [
     {
-      "sku": "T",
+      "sku": "GHD",
       "oficina": "VIT",
-      "cantidad": 3.0,
-      "nota": "Recepcion / CRISTIAN LAGOS"
-    },
-    {
-      "sku": "CAMA",
-      "oficina": "VIT",
-      "cantidad": 10.0,
-      "nota": "Recepcion / CRISTIAN LAGOS"
-    },
-    {
-      "sku": "PV",
-      "oficina": "PAT",
-      "cantidad": 2.0,
-      "nota": "Recepcion / CRISTIAN LAGOS"
-    },
-    {
-      "sku": "RB",
-      "oficina": "PAT",
       "cantidad": 1.0,
-      "nota": "Recepcion / CRISTIAN LAGOS"
-    },
-    {
-      "sku": "LF",
-      "oficina": "PAT",
-      "cantidad": 1.0,
-      "nota": "Recepcion / CRISTIAN LAGOS"
+      "nota": "PEDIDO PATAGUAS EL MIERCOLES"
     }
-  ],
-  "consumos": []
+  ]
 }

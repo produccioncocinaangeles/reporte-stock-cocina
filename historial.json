@@ -1,5 +1,5 @@
 {
-  "ultimo_update": "2026-12-06T00:03:19",
+  "ultimo_update": "2026-12-07T00:05:49",
   "movimientos": [
     {
       "fecha": "2026-01-02",
@@ -120485,6 +120485,39 @@
       "cantidad": 1.0,
       "doc_id": 0,
       "inferido": true
+    },
+    {
+      "fecha": "2026-12-06",
+      "sku": "CLC",
+      "oficina": "VIT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23057
+    },
+    {
+      "fecha": "2026-12-06",
+      "sku": "LCM",
+      "oficina": "VIT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23057
+    },
+    {
+      "fecha": "2026-12-06",
+      "sku": "LS",
+      "oficina": "PAT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23058
+    },
+    {
+      "fecha": "2026-12-06",
+      "sku": "GHD",
+      "oficina": "VIT",
+      "tipo": "consumo",
+      "cantidad": 1.0,
+      "doc_id": "C1801",
+      "nota": "PEDIDO PATAGUAS EL MIERCOLES"
     }
   ],
   "docs_ignorar": [
@@ -120838,5 +120871,5 @@
     ]
   ],
   "ultima_recepcion_id": 5583,
-  "ultimo_consumo_id": 1800
+  "ultimo_consumo_id": 1801
 }
