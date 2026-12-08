@@ -1,14 +1,267 @@
 {
-  "fecha": "2026-12-07",
+  "fecha": "2026-12-08",
   "entradas": [],
   "salidas": [],
-  "recepciones": [],
-  "consumos": [
+  "recepciones": [
+    {
+      "sku": "PDF",
+      "oficina": "VIT",
+      "cantidad": 2.0,
+      "nota": "Ajuste de Stock: Bernardita  Alamos"
+    },
+    {
+      "sku": "RDF",
+      "oficina": "VIT",
+      "cantidad": 2.0,
+      "nota": "Ajuste de Stock: Bernardita  Alamos"
+    },
+    {
+      "sku": "PV",
+      "oficina": "VIT",
+      "cantidad": 10.0,
+      "nota": "Recepcion / CRISTIAN LAGOS"
+    },
+    {
+      "sku": "MMR",
+      "oficina": "VIT",
+      "cantidad": 1.0,
+      "nota": "Ajuste de Stock: Bernardita  Alamos"
+    },
+    {
+      "sku": "TS",
+      "oficina": "VIT",
+      "cantidad": 1.0,
+      "nota": "Ajuste de Stock: Bernardita  Alamos"
+    },
+    {
+      "sku": "CL",
+      "oficina": "VIT",
+      "cantidad": 1.0,
+      "nota": "Ajuste de Stock: Bernardita  Alamos"
+    },
+    {
+      "sku": "PCP",
+      "oficina": "VIT",
+      "cantidad": 1.0,
+      "nota": "Ajuste de Stock: Bernardita  Alamos"
+    },
+    {
+      "sku": "EJ",
+      "oficina": "VIT",
+      "cantidad": 1.0,
+      "nota": "Ajuste de Stock: Bernardita  Alamos"
+    },
+    {
+      "sku": "CC",
+      "oficina": "VIT",
+      "cantidad": 1.0,
+      "nota": "Ajuste de Stock: Bernardita  Alamos"
+    },
+    {
+      "sku": "FSP",
+      "oficina": "VIT",
+      "cantidad": 1.0,
+      "nota": "Ajuste de Stock: Bernardita  Alamos"
+    },
+    {
+      "sku": "BAP",
+      "oficina": "VIT",
+      "cantidad": 1.0,
+      "nota": "Ajuste de Stock: Bernardita  Alamos"
+    },
+    {
+      "sku": "PC",
+      "oficina": "VIT",
+      "cantidad": 1.0,
+      "nota": "Ajuste de Stock: Bernardita  Alamos"
+    },
+    {
+      "sku": "AS",
+      "oficina": "VIT",
+      "cantidad": 1.0,
+      "nota": "Ajuste de Stock: Bernardita  Alamos"
+    },
+    {
+      "sku": "PAC",
+      "oficina": "VIT",
+      "cantidad": 1.0,
+      "nota": "Ajuste de Stock: Bernardita  Alamos"
+    },
+    {
+      "sku": "MV",
+      "oficina": "VIT",
+      "cantidad": 2.0,
+      "nota": "Ajuste de Stock: Bernardita  Alamos"
+    },
+    {
+      "sku": "MDH",
+      "oficina": "VIT",
+      "cantidad": 1.0,
+      "nota": "Ajuste de Stock: Bernardita  Alamos"
+    },
     {
       "sku": "GHD",
       "oficina": "VIT",
       "cantidad": 1.0,
-      "nota": "PEDIDO PATAGUAS EL MIERCOLES"
+      "nota": "Ajuste de Stock: Bernardita  Alamos"
+    },
+    {
+      "sku": "TFC",
+      "oficina": "VIT",
+      "cantidad": 1.0,
+      "nota": "Ajuste de Stock: Bernardita  Alamos"
+    },
+    {
+      "sku": "TFC",
+      "oficina": "VIT",
+      "cantidad": 1.0,
+      "nota": "Ajuste de Stock: Bernardita  Alamos"
+    },
+    {
+      "sku": "FC",
+      "oficina": "VIT",
+      "cantidad": 1.0,
+      "nota": "Ajuste de Stock: Bernardita  Alamos"
+    },
+    {
+      "sku": "CXL",
+      "oficina": "VIT",
+      "cantidad": 1.0,
+      "nota": "Ajuste de Stock: Bernardita  Alamos"
+    },
+    {
+      "sku": "RPP",
+      "oficina": "VIT",
+      "cantidad": 1.0,
+      "nota": "Recepcion / CRISTIAN LAGOS"
+    },
+    {
+      "sku": "EM",
+      "oficina": "VIT",
+      "cantidad": 13.0,
+      "nota": "Recepcion / CRISTIAN LAGOS"
+    },
+    {
+      "sku": "CLC",
+      "oficina": "PAT",
+      "cantidad": 1.0,
+      "nota": "Recepcion / CRISTIAN LAGOS"
+    },
+    {
+      "sku": "BADIAC",
+      "oficina": "PAT",
+      "cantidad": 22.0,
+      "nota": "Recepcion / CRISTIAN LAGOS"
+    },
+    {
+      "sku": "BADIAG",
+      "oficina": "PAT",
+      "cantidad": 5.0,
+      "nota": "Recepcion / CRISTIAN LAGOS"
+    },
+    {
+      "sku": "CSA",
+      "oficina": "PAT",
+      "cantidad": 8.0,
+      "nota": "Recepcion / CRISTIAN LAGOS"
+    },
+    {
+      "sku": "BURMA",
+      "oficina": "PAT",
+      "cantidad": 9.0,
+      "nota": "Recepcion / CRISTIAN LAGOS"
+    },
+    {
+      "sku": "PCP",
+      "oficina": "PAT",
+      "cantidad": 4.0,
+      "nota": "Recepcion / CRISTIAN LAGOS"
+    },
+    {
+      "sku": "SAL",
+      "oficina": "PAT",
+      "cantidad": 1.0,
+      "nota": "Recepcion / CRISTIAN LAGOS"
+    },
+    {
+      "sku": "TLS",
+      "oficina": "PAT",
+      "cantidad": 4.0,
+      "nota": "Recepcion / CRISTIAN LAGOS"
+    },
+    {
+      "sku": "T",
+      "oficina": "VIT",
+      "cantidad": 7.0,
+      "nota": "Recepcion / CRISTIAN LAGOS"
+    },
+    {
+      "sku": "FLOR",
+      "oficina": "VIT",
+      "cantidad": 1.0,
+      "nota": "Recepcion / CRISTIAN LAGOS"
+    }
+  ],
+  "consumos": [
+    {
+      "sku": "AS",
+      "oficina": "PAT",
+      "cantidad": 1.0,
+      "nota": "FALTANTES EN TIENDA PATAGUAS"
+    },
+    {
+      "sku": "ZEITUN",
+      "oficina": "PAT",
+      "cantidad": 2.0,
+      "nota": "FALTANTES EN TIENDA PATAGUAS"
+    },
+    {
+      "sku": "BOCA",
+      "oficina": "PAT",
+      "cantidad": 1.0,
+      "nota": "FALTANTES EN TIENDA PATAGUAS"
+    },
+    {
+      "sku": "HDV",
+      "oficina": "PAT",
+      "cantidad": 6.0,
+      "nota": "FALTANTES EN TIENDA PATAGUAS"
+    },
+    {
+      "sku": "C1K",
+      "oficina": "PAT",
+      "cantidad": 1.0,
+      "nota": "FALTANTES EN TIENDA PATAGUAS"
+    },
+    {
+      "sku": "CDL",
+      "oficina": "PAT",
+      "cantidad": 1.0,
+      "nota": "FALTANTES EN TIENDA PATAGUAS"
+    },
+    {
+      "sku": "ÑC",
+      "oficina": "PAT",
+      "cantidad": 1.0,
+      "nota": "FALTANTES EN TIENDA PATAGUAS"
+    },
+    {
+      "sku": "TCF",
+      "oficina": "PAT",
+      "cantidad": 1.0,
+      "nota": "FALTANTES EN TIENDA PATAGUAS"
+    },
+    {
+      "sku": "CJ",
+      "oficina": "PAT",
+      "cantidad": 1.0,
+      "nota": "FALTANTES EN TIENDA PATAGUAS"
+    },
+    {
+      "sku": "FLOR",
+      "oficina": "PAT",
+      "cantidad": 1.0,
+      "nota": "para vitacura"
     }
   ]
 }
