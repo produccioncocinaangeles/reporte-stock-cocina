@@ -1,5 +1,5 @@
 {
-  "ultimo_update": "2026-12-08T04:27:21",
+  "ultimo_update": "2026-12-09T03:30:49",
   "movimientos": [
     {
       "fecha": "2026-01-02",
@@ -121314,6 +121314,54 @@
       "cantidad": 1.0,
       "doc_id": "C1803",
       "nota": "para vitacura"
+    },
+    {
+      "fecha": "2026-12-08",
+      "sku": "CC",
+      "oficina": "VIT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23074
+    },
+    {
+      "fecha": "2026-12-08",
+      "sku": "CDL",
+      "oficina": "VIT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23076
+    },
+    {
+      "fecha": "2026-12-08",
+      "sku": "FC",
+      "oficina": "VIT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23077
+    },
+    {
+      "fecha": "2026-12-08",
+      "sku": "PE",
+      "oficina": "PAT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23073
+    },
+    {
+      "fecha": "2026-12-08",
+      "sku": "PP",
+      "oficina": "PAT",
+      "tipo": "venta",
+      "cantidad": 2.0,
+      "doc_id": 23073
+    },
+    {
+      "fecha": "2026-12-08",
+      "sku": "MMR",
+      "oficina": "PAT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23075
     }
   ],
   "docs_ignorar": [
