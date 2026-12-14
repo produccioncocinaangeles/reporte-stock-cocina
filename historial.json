@@ -1,5 +1,5 @@
 {
-  "ultimo_update": "2026-12-13T06:29:08",
+  "ultimo_update": "2026-12-14T06:53:20",
   "movimientos": [
     {
       "fecha": "2026-01-02",
@@ -123973,6 +123973,206 @@
       "cantidad": 3.0,
       "doc_id": 0,
       "inferido": true
+    },
+    {
+      "fecha": "2026-12-13",
+      "sku": "FC",
+      "oficina": "VIT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23159
+    },
+    {
+      "fecha": "2026-12-13",
+      "sku": "CLC",
+      "oficina": "VIT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23160
+    },
+    {
+      "fecha": "2026-12-13",
+      "sku": "LCM",
+      "oficina": "VIT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23161
+    },
+    {
+      "fecha": "2026-12-13",
+      "sku": "CAMA",
+      "oficina": "VIT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23162
+    },
+    {
+      "fecha": "2026-12-13",
+      "sku": "CHF",
+      "oficina": "VIT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23164
+    },
+    {
+      "fecha": "2026-12-13",
+      "sku": "ÑC",
+      "oficina": "VIT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23164
+    },
+    {
+      "fecha": "2026-12-13",
+      "sku": "CL",
+      "oficina": "VIT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23166
+    },
+    {
+      "fecha": "2026-12-13",
+      "sku": "FC",
+      "oficina": "VIT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23167
+    },
+    {
+      "fecha": "2026-12-13",
+      "sku": "TPP",
+      "oficina": "VIT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23167
+    },
+    {
+      "fecha": "2026-12-13",
+      "sku": "T",
+      "oficina": "VIT",
+      "tipo": "venta",
+      "cantidad": 2.0,
+      "doc_id": 23168
+    },
+    {
+      "fecha": "2026-12-13",
+      "sku": "PV",
+      "oficina": "VIT",
+      "tipo": "venta",
+      "cantidad": 2.0,
+      "doc_id": 23169
+    },
+    {
+      "fecha": "2026-12-13",
+      "sku": "CLC",
+      "oficina": "VIT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23174
+    },
+    {
+      "fecha": "2026-12-13",
+      "sku": "CLC",
+      "oficina": "PAT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23156
+    },
+    {
+      "fecha": "2026-12-13",
+      "sku": "CLC",
+      "oficina": "PAT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23157
+    },
+    {
+      "fecha": "2026-12-13",
+      "sku": "CJ",
+      "oficina": "PAT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23157
+    },
+    {
+      "fecha": "2026-12-13",
+      "sku": "CJ",
+      "oficina": "PAT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23158
+    },
+    {
+      "fecha": "2026-12-13",
+      "sku": "PAC",
+      "oficina": "PAT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23163
+    },
+    {
+      "fecha": "2026-12-13",
+      "sku": "FCT",
+      "oficina": "PAT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23163
+    },
+    {
+      "fecha": "2026-12-13",
+      "sku": "PCP",
+      "oficina": "PAT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23165
+    },
+    {
+      "fecha": "2026-12-13",
+      "sku": "TL",
+      "oficina": "PAT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23165
+    },
+    {
+      "fecha": "2026-12-13",
+      "sku": "LR",
+      "oficina": "PAT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23170
+    },
+    {
+      "fecha": "2026-12-13",
+      "sku": "PN",
+      "oficina": "PAT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23171
+    },
+    {
+      "fecha": "2026-12-13",
+      "sku": "CBN",
+      "oficina": "PAT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23172
+    },
+    {
+      "fecha": "2026-12-13",
+      "sku": "CDM",
+      "oficina": "PAT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23173
+    },
+    {
+      "fecha": "2026-12-13",
+      "sku": "TP",
+      "oficina": "PAT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23173
     }
   ],
   "docs_ignorar": [
