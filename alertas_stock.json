@@ -1,7 +1,153 @@
 {
-  "fecha": "2026-12-14",
-  "entradas": [],
+  "fecha": "2026-12-15",
+  "entradas": [
+    {
+      "sku": "HDV",
+      "oficina": "VIT",
+      "cantidad": 5.0
+    }
+  ],
   "salidas": [],
-  "recepciones": [],
-  "consumos": []
+  "recepciones": [
+    {
+      "sku": "PN",
+      "oficina": "VIT",
+      "cantidad": 1.0,
+      "nota": "Ajuste de Stock: Bernardita  Alamos"
+    },
+    {
+      "sku": "AS",
+      "oficina": "PAT",
+      "cantidad": 1.0,
+      "nota": "Ajuste de Stock: Bernardita  Alamos"
+    },
+    {
+      "sku": "ÑP",
+      "oficina": "PAT",
+      "cantidad": 1.0,
+      "nota": "Ajuste de Stock: Bernardita  Alamos"
+    },
+    {
+      "sku": "PN",
+      "oficina": "PAT",
+      "cantidad": 2.0,
+      "nota": "Ajuste de Stock: Bernardita  Alamos"
+    },
+    {
+      "sku": "POND",
+      "oficina": "PAT",
+      "cantidad": 2.0,
+      "nota": "Ajuste de Stock: Bernardita  Alamos"
+    },
+    {
+      "sku": "FC",
+      "oficina": "VIT",
+      "cantidad": 33.0,
+      "nota": "Recepcion / CRISTIAN LAGOS"
+    },
+    {
+      "sku": "CBN",
+      "oficina": "VIT",
+      "cantidad": 15.0,
+      "nota": "Recepcion / CRISTIAN LAGOS"
+    },
+    {
+      "sku": "CAMA",
+      "oficina": "VIT",
+      "cantidad": 1.0,
+      "nota": "Recepcion / CRISTIAN LAGOS"
+    },
+    {
+      "sku": "CAMAC",
+      "oficina": "VIT",
+      "cantidad": 1.0,
+      "nota": "Recepcion / CRISTIAN LAGOS"
+    },
+    {
+      "sku": "RB",
+      "oficina": "VIT",
+      "cantidad": 3.0,
+      "nota": "Recepcion / CRISTIAN LAGOS"
+    },
+    {
+      "sku": "T",
+      "oficina": "VIT",
+      "cantidad": 4.0,
+      "nota": "Recepcion / CRISTIAN LAGOS"
+    },
+    {
+      "sku": "TA",
+      "oficina": "VIT",
+      "cantidad": 1.0,
+      "nota": "Recepcion / CRISTIAN LAGOS"
+    },
+    {
+      "sku": "CAMAC",
+      "oficina": "VIT",
+      "cantidad": 2.0,
+      "nota": "Recepcion / CRISTIAN LAGOS"
+    },
+    {
+      "sku": "CL",
+      "oficina": "VIT",
+      "cantidad": 3.0,
+      "nota": "Recepcion / CRISTIAN LAGOS"
+    },
+    {
+      "sku": "MMR",
+      "oficina": "VIT",
+      "cantidad": 1.0,
+      "nota": "Recepcion / CRISTIAN LAGOS"
+    },
+    {
+      "sku": "MMR",
+      "oficina": "VIT",
+      "cantidad": 1.0,
+      "nota": "Recepcion / CRISTIAN LAGOS"
+    },
+    {
+      "sku": "P",
+      "oficina": "VIT",
+      "cantidad": 5.0,
+      "nota": "Recepcion / CRISTIAN LAGOS"
+    }
+  ],
+  "consumos": [
+    {
+      "sku": "PN",
+      "oficina": "PAT",
+      "cantidad": 2.0,
+      "nota": "Ajuste de Stock: Bernardita  Alamos"
+    },
+    {
+      "sku": "AS",
+      "oficina": "PAT",
+      "cantidad": 2.0,
+      "nota": "Ajuste de Stock: Bernardita  Alamos"
+    },
+    {
+      "sku": "ÑP",
+      "oficina": "VIT",
+      "cantidad": 1.0,
+      "nota": "Ajuste de Stock: Bernardita  Alamos"
+    },
+    {
+      "sku": "P",
+      "oficina": "PAT",
+      "cantidad": 2.0,
+      "nota": "Ajuste de Stock: Bernardita  Alamos"
+    },
+    {
+      "sku": "EC",
+      "oficina": "PAT",
+      "cantidad": 1.0,
+      "nota": "Ajuste de Stock: Bernardita  Alamos"
+    },
+    {
+      "sku": "P",
+      "oficina": "PAT",
+      "cantidad": 5.0,
+      "nota": "pedido vitacura"
+    }
+  ]
 }
