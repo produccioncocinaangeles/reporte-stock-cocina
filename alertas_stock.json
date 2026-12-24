@@ -1,82 +1,81 @@
 {
-  "fecha": "2026-12-22",
+  "fecha": "2026-12-23",
   "entradas": [
     {
       "sku": "P",
       "oficina": "VIT",
       "cantidad": 1.0
+    },
+    {
+      "sku": "P",
+      "oficina": "PAT",
+      "cantidad": 5.0
     }
   ],
   "salidas": [],
   "recepciones": [
     {
-      "sku": "MCC",
-      "oficina": "VIT",
-      "cantidad": 1.0,
-      "nota": "Recepcion / CRISTIAN LAGOS"
-    },
-    {
-      "sku": "CLC",
-      "oficina": "VIT",
-      "cantidad": 1.0,
-      "nota": "Recepcion / CRISTIAN LAGOS"
-    },
-    {
-      "sku": "TACITAS",
+      "sku": "POND",
       "oficina": "PAT",
-      "cantidad": 12.0,
+      "cantidad": 3.0,
       "nota": "Ajuste de Stock: Bernardita  Alamos"
     },
     {
-      "sku": "PCP",
+      "sku": "LA",
       "oficina": "PAT",
-      "cantidad": 1.0,
+      "cantidad": 3.0,
+      "nota": "Ajuste de Stock: Bernardita  Alamos"
+    },
+    {
+      "sku": "BURMA",
+      "oficina": "PAT",
+      "cantidad": 5.0,
+      "nota": "Ajuste de Stock: Bernardita  Alamos"
+    },
+    {
+      "sku": "BURMA",
+      "oficina": "PAT",
+      "cantidad": 6.0,
+      "nota": "Recepcion / CRISTIAN LAGOS"
+    },
+    {
+      "sku": "CAC",
+      "oficina": "VIT",
+      "cantidad": 2.0,
+      "nota": "Ajuste de Stock: Bernardita  Alamos"
+    },
+    {
+      "sku": "POND",
+      "oficina": "PAT",
+      "cantidad": 6.0,
+      "nota": "Ajuste de Stock: Bernardita  Alamos"
+    },
+    {
+      "sku": "AS",
+      "oficina": "VIT",
+      "cantidad": 10.0,
+      "nota": "Ajuste de Stock: Bernardita  Alamos"
+    },
+    {
+      "sku": "CAMA",
+      "oficina": "PAT",
+      "cantidad": 3.0,
       "nota": "Recepcion / YALECI CHIQUINQUIRA"
     },
     {
-      "sku": "T",
+      "sku": "PCP",
       "oficina": "PAT",
       "cantidad": 2.0,
       "nota": "Recepcion / YALECI CHIQUINQUIRA"
     },
     {
-      "sku": "CAMA",
-      "oficina": "PAT",
-      "cantidad": 4.0,
-      "nota": "Recepcion / YALECI CHIQUINQUIRA"
-    },
-    {
-      "sku": "TIRAS",
+      "sku": "MCL",
       "oficina": "PAT",
       "cantidad": 4.0,
       "nota": "Recepcion / YALECI CHIQUINQUIRA"
     },
     {
       "sku": "TA",
-      "oficina": "PAT",
-      "cantidad": 4.0,
-      "nota": "Recepcion / YALECI CHIQUINQUIRA"
-    },
-    {
-      "sku": "TS",
-      "oficina": "PAT",
-      "cantidad": 4.0,
-      "nota": "Recepcion / YALECI CHIQUINQUIRA"
-    },
-    {
-      "sku": "RA",
-      "oficina": "PAT",
-      "cantidad": 2.0,
-      "nota": "Recepcion / YALECI CHIQUINQUIRA"
-    },
-    {
-      "sku": "RM",
-      "oficina": "PAT",
-      "cantidad": 1.0,
-      "nota": "Recepcion / YALECI CHIQUINQUIRA"
-    },
-    {
-      "sku": "EC",
       "oficina": "PAT",
       "cantidad": 2.0,
       "nota": "Recepcion / YALECI CHIQUINQUIRA"
@@ -84,11 +83,17 @@
     {
       "sku": "TPU",
       "oficina": "PAT",
+      "cantidad": 1.0,
+      "nota": "Recepcion / YALECI CHIQUINQUIRA"
+    },
+    {
+      "sku": "TIRAS",
+      "oficina": "PAT",
       "cantidad": 3.0,
       "nota": "Recepcion / YALECI CHIQUINQUIRA"
     },
     {
-      "sku": "TLS",
+      "sku": "CJ",
       "oficina": "PAT",
       "cantidad": 3.0,
       "nota": "Recepcion / YALECI CHIQUINQUIRA"
@@ -96,271 +101,67 @@
     {
       "sku": "ÑC",
       "oficina": "PAT",
-      "cantidad": 3.0,
-      "nota": "Recepcion / YALECI CHIQUINQUIRA"
-    },
-    {
-      "sku": "ÑJ",
-      "oficina": "PAT",
-      "cantidad": 3.0,
-      "nota": "Recepcion / YALECI CHIQUINQUIRA"
-    },
-    {
-      "sku": "VAT",
-      "oficina": "PAT",
-      "cantidad": 3.0,
-      "nota": "Recepcion / YALECI CHIQUINQUIRA"
-    },
-    {
-      "sku": "BAP",
-      "oficina": "PAT",
-      "cantidad": 3.0,
-      "nota": "Recepcion / YALECI CHIQUINQUIRA"
-    },
-    {
-      "sku": "POND",
-      "oficina": "VIT",
       "cantidad": 1.0,
-      "nota": "Recepcion / CRISTIAN LAGOS"
-    },
-    {
-      "sku": "POND",
-      "oficina": "VIT",
-      "cantidad": 12.0,
-      "nota": "Recepcion / CRISTIAN LAGOS"
-    },
-    {
-      "sku": "POND",
-      "oficina": "VIT",
-      "cantidad": 2.0,
-      "nota": "Recepcion / CRISTIAN LAGOS"
-    },
-    {
-      "sku": "POND",
-      "oficina": "VIT",
-      "cantidad": 5.0,
-      "nota": "Recepcion / CRISTIAN LAGOS"
-    },
-    {
-      "sku": "P",
-      "oficina": "VIT",
-      "cantidad": 7.0,
-      "nota": "Recepcion / CRISTIAN LAGOS"
-    },
-    {
-      "sku": "BOCA",
-      "oficina": "PAT",
-      "cantidad": 24.0,
-      "nota": "Ajuste de Stock: Bernardita  Alamos"
-    },
-    {
-      "sku": "TLS",
-      "oficina": "VIT",
-      "cantidad": 2.0,
-      "nota": "Ajuste de Stock: Bernardita  Alamos"
-    },
-    {
-      "sku": "CLC",
-      "oficina": "VIT",
-      "cantidad": 9.0,
-      "nota": "Ajuste de Stock: Bernardita  Alamos"
-    },
-    {
-      "sku": "CLC",
-      "oficina": "VIT",
-      "cantidad": 1.0,
-      "nota": "Ajuste de Stock: Bernardita  Alamos"
-    },
-    {
-      "sku": "BAP",
-      "oficina": "VIT",
-      "cantidad": 1.0,
-      "nota": "Ajuste de Stock: Bernardita  Alamos"
-    },
-    {
-      "sku": "RB",
-      "oficina": "VIT",
-      "cantidad": 4.0,
-      "nota": "Ajuste de Stock: Bernardita  Alamos"
-    },
-    {
-      "sku": "BAP",
-      "oficina": "PAT",
-      "cantidad": 1.0,
-      "nota": "Ajuste de Stock: Bernardita  Alamos"
-    },
-    {
-      "sku": "CHF",
-      "oficina": "PAT",
-      "cantidad": 6.0,
-      "nota": "Ajuste de Stock: Bernardita  Alamos"
-    },
-    {
-      "sku": "BAP",
-      "oficina": "VIT",
-      "cantidad": 1.0,
-      "nota": "Ajuste de Stock: Bernardita  Alamos"
-    },
-    {
-      "sku": "CHF",
-      "oficina": "VIT",
-      "cantidad": 6.0,
-      "nota": "Ajuste de Stock: Bernardita  Alamos"
-    },
-    {
-      "sku": "CDL",
-      "oficina": "VIT",
-      "cantidad": 12.0,
-      "nota": "Ajuste de Stock: Bernardita  Alamos"
-    },
-    {
-      "sku": "CDM",
-      "oficina": "VIT",
-      "cantidad": 6.0,
-      "nota": "Ajuste de Stock: Bernardita  Alamos"
-    },
-    {
-      "sku": "MCL",
-      "oficina": "VIT",
-      "cantidad": 14.0,
-      "nota": "Ajuste de Stock: Bernardita  Alamos"
-    },
-    {
-      "sku": "MCC",
-      "oficina": "VIT",
-      "cantidad": 14.0,
-      "nota": "Ajuste de Stock: Bernardita  Alamos"
-    },
-    {
-      "sku": "MCL",
-      "oficina": "VIT",
-      "cantidad": 13.0,
-      "nota": "Ajuste de Stock: Bernardita  Alamos"
-    },
-    {
-      "sku": "TBN",
-      "oficina": "VIT",
-      "cantidad": 8.0,
-      "nota": "Ajuste de Stock: Bernardita  Alamos"
-    },
-    {
-      "sku": "T",
-      "oficina": "VIT",
-      "cantidad": 12.0,
-      "nota": "Ajuste de Stock: Bernardita  Alamos"
-    },
-    {
-      "sku": "BOCA",
-      "oficina": "PAT",
-      "cantidad": 1.0,
-      "nota": "215"
-    },
-    {
-      "sku": "TLS",
-      "oficina": "PAT",
-      "cantidad": 1.0,
-      "nota": "215"
-    },
-    {
-      "sku": "THF",
-      "oficina": "VIT",
-      "cantidad": 7.0,
-      "nota": "Recepcion / CRISTIAN LAGOS"
-    },
-    {
-      "sku": "CJ",
-      "oficina": "VIT",
-      "cantidad": 7.0,
-      "nota": "Recepcion / CRISTIAN LAGOS"
-    },
-    {
-      "sku": "CBN",
-      "oficina": "PAT",
-      "cantidad": 1.0,
-      "nota": "Recepcion / YALECI CHIQUINQUIRA"
-    },
-    {
-      "sku": "PV",
-      "oficina": "PAT",
-      "cantidad": 3.0,
-      "nota": "Recepcion / YALECI CHIQUINQUIRA"
-    },
-    {
-      "sku": "CAMA",
-      "oficina": "PAT",
-      "cantidad": 5.0,
-      "nota": "Recepcion / YALECI CHIQUINQUIRA"
-    },
-    {
-      "sku": "CHF",
-      "oficina": "PAT",
-      "cantidad": 2.0,
-      "nota": "Recepcion / YALECI CHIQUINQUIRA"
-    },
-    {
-      "sku": "CAC",
-      "oficina": "PAT",
-      "cantidad": 2.0,
       "nota": "Recepcion / YALECI CHIQUINQUIRA"
     },
     {
       "sku": "CLC",
       "oficina": "PAT",
-      "cantidad": 4.0,
+      "cantidad": 1.0,
       "nota": "Recepcion / YALECI CHIQUINQUIRA"
     },
     {
-      "sku": "CDM",
+      "sku": "FC",
       "oficina": "PAT",
       "cantidad": 3.0,
+      "nota": "Recepcion / YALECI CHIQUINQUIRA"
+    },
+    {
+      "sku": "OP",
+      "oficina": "PAT",
+      "cantidad": 1.0,
       "nota": "Recepcion / YALECI CHIQUINQUIRA"
     },
     {
       "sku": "EPC",
       "oficina": "PAT",
       "cantidad": 2.0,
-      "nota": "Recepcion / YALECI CHIQUINQUIRA"
+      "nota": "Ajuste de Stock: Bernardita  Alamos"
     },
     {
-      "sku": "EC",
+      "sku": "TA",
       "oficina": "PAT",
       "cantidad": 1.0,
-      "nota": "Recepcion / YALECI CHIQUINQUIRA"
+      "nota": "Ajuste de Stock: Bernardita  Alamos"
     },
     {
-      "sku": "MIGNON",
-      "oficina": "PAT",
-      "cantidad": 3.0,
-      "nota": "Recepcion / YALECI CHIQUINQUIRA"
-    },
-    {
-      "sku": "LA",
-      "oficina": "PAT",
+      "sku": "TS",
+      "oficina": "VIT",
       "cantidad": 1.0,
-      "nota": "Recepcion / YALECI CHIQUINQUIRA"
+      "nota": "Recepcion / CRISTIAN LAGOS"
     },
     {
-      "sku": "MCC",
+      "sku": "CXL",
+      "oficina": "VIT",
+      "cantidad": 4.0,
+      "nota": "Recepcion / CRISTIAN LAGOS"
+    },
+    {
+      "sku": "CAMA",
+      "oficina": "VIT",
+      "cantidad": 18.0,
+      "nota": "Recepcion / CRISTIAN LAGOS"
+    },
+    {
+      "sku": "CJ",
       "oficina": "PAT",
-      "cantidad": 5.0,
+      "cantidad": 2.0,
       "nota": "Recepcion / YALECI CHIQUINQUIRA"
     },
     {
-      "sku": "MCL",
+      "sku": "AS",
       "oficina": "PAT",
       "cantidad": 8.0,
-      "nota": "Recepcion / YALECI CHIQUINQUIRA"
-    },
-    {
-      "sku": "PCP",
-      "oficina": "PAT",
-      "cantidad": 8.0,
-      "nota": "Recepcion / YALECI CHIQUINQUIRA"
-    },
-    {
-      "sku": "TCM",
-      "oficina": "PAT",
-      "cantidad": 3.0,
       "nota": "Recepcion / YALECI CHIQUINQUIRA"
     },
     {
@@ -370,90 +171,66 @@
       "nota": "Recepcion / YALECI CHIQUINQUIRA"
     },
     {
-      "sku": "TS",
-      "oficina": "PAT",
-      "cantidad": 2.0,
-      "nota": "Recepcion / YALECI CHIQUINQUIRA"
-    },
-    {
-      "sku": "TMF",
-      "oficina": "PAT",
-      "cantidad": 2.0,
-      "nota": "Recepcion / YALECI CHIQUINQUIRA"
-    },
-    {
-      "sku": "TFC",
-      "oficina": "PAT",
-      "cantidad": 3.0,
-      "nota": "Recepcion / YALECI CHIQUINQUIRA"
-    },
-    {
-      "sku": "VAT",
-      "oficina": "PAT",
-      "cantidad": 3.0,
-      "nota": "Recepcion / YALECI CHIQUINQUIRA"
-    },
-    {
-      "sku": "THF",
+      "sku": "PCP",
       "oficina": "PAT",
       "cantidad": 4.0,
       "nota": "Recepcion / YALECI CHIQUINQUIRA"
     },
     {
-      "sku": "P",
+      "sku": "CXL",
+      "oficina": "PAT",
+      "cantidad": 3.0,
+      "nota": "Recepcion / YALECI CHIQUINQUIRA"
+    },
+    {
+      "sku": "MCL",
+      "oficina": "PAT",
+      "cantidad": 4.0,
+      "nota": "Recepcion / YALECI CHIQUINQUIRA"
+    },
+    {
+      "sku": "MCC",
+      "oficina": "PAT",
+      "cantidad": 2.0,
+      "nota": "Recepcion / YALECI CHIQUINQUIRA"
+    },
+    {
+      "sku": "CAMA",
       "oficina": "PAT",
       "cantidad": 6.0,
+      "nota": "Recepcion / YALECI CHIQUINQUIRA"
+    },
+    {
+      "sku": "CLC",
+      "oficina": "PAT",
+      "cantidad": 2.0,
+      "nota": "Recepcion / YALECI CHIQUINQUIRA"
+    },
+    {
+      "sku": "CAC",
+      "oficina": "PAT",
+      "cantidad": 1.0,
       "nota": "Recepcion / YALECI CHIQUINQUIRA"
     }
   ],
   "consumos": [
     {
-      "sku": "GHD",
-      "oficina": "VIT",
-      "cantidad": 3.0,
-      "nota": "para las pataguas"
-    },
-    {
-      "sku": "BAP",
-      "oficina": "PAT",
-      "cantidad": 1.0,
-      "nota": "Ajuste de Stock: Bernardita  Alamos"
-    },
-    {
-      "sku": "CHF",
-      "oficina": "PAT",
-      "cantidad": 6.0,
-      "nota": "Ajuste de Stock: Bernardita  Alamos"
-    },
-    {
-      "sku": "FC",
-      "oficina": "VIT",
-      "cantidad": 1.0,
-      "nota": "Ajuste de Stock: Bernardita  Alamos"
-    },
-    {
-      "sku": "POND",
-      "oficina": "VIT",
-      "cantidad": 5.0,
-      "nota": "Ajuste de Stock: Bernardita  Alamos"
-    },
-    {
-      "sku": "HDV",
-      "oficina": "VIT",
-      "cantidad": 1.0,
-      "nota": "Ajuste de Stock: Bernardita  Alamos"
-    },
-    {
-      "sku": "VAT",
-      "oficina": "VIT",
-      "cantidad": 1.0,
-      "nota": "Ajuste de Stock: Bernardita  Alamos"
-    },
-    {
       "sku": "MIGNON",
       "oficina": "VIT",
+      "cantidad": 1.0,
+      "nota": "Consumo / CRISTIAN LAGOS"
+    },
+    {
+      "sku": "EPC",
+      "oficina": "PAT",
       "cantidad": 2.0,
-      "nota": "pedido de las pataguas"
+      "nota": "Ajuste de Stock: Bernardita  Alamos"
+    },
+    {
+      "sku": "TA",
+      "oficina": "PAT",
+      "cantidad": 1.0,
+      "nota": "Ajuste de Stock: Bernardita  Alamos"
     }
   ]
 }
