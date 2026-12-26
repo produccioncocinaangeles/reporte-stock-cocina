@@ -1,62 +1,7 @@
 {
-  "fecha": "2026-12-24",
-  "entradas": [
-    {
-      "sku": "P",
-      "oficina": "VIT",
-      "cantidad": 1.0
-    }
-  ],
+  "fecha": "2026-12-25",
+  "entradas": [],
   "salidas": [],
-  "recepciones": [
-    {
-      "sku": "PAH",
-      "oficina": "VIT",
-      "cantidad": 1.0,
-      "nota": "Recepcion / CRISTIAN LAGOS"
-    },
-    {
-      "sku": "JGN",
-      "oficina": "VIT",
-      "cantidad": 1.0,
-      "nota": "Recepcion / CRISTIAN LAGOS"
-    },
-    {
-      "sku": "T",
-      "oficina": "PAT",
-      "cantidad": 12.0,
-      "nota": "Recepcion / CRISTIAN LAGOS"
-    },
-    {
-      "sku": "PAH",
-      "oficina": "VIT",
-      "cantidad": 1.0,
-      "nota": "Recepcion / CRISTIAN LAGOS"
-    },
-    {
-      "sku": "PC",
-      "oficina": "VIT",
-      "cantidad": 2.0,
-      "nota": "Recepcion / CRISTIAN LAGOS"
-    },
-    {
-      "sku": "AS",
-      "oficina": "VIT",
-      "cantidad": 18.0,
-      "nota": "Recepcion / CRISTIAN LAGOS"
-    },
-    {
-      "sku": "CDM",
-      "oficina": "VIT",
-      "cantidad": 6.0,
-      "nota": "Recepcion / CRISTIAN LAGOS"
-    },
-    {
-      "sku": "CHF",
-      "oficina": "VIT",
-      "cantidad": 7.0,
-      "nota": "Recepcion / CRISTIAN LAGOS"
-    }
-  ],
+  "recepciones": [],
   "consumos": []
 }
