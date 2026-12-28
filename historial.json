@@ -1,5 +1,5 @@
 {
-  "ultimo_update": "2026-12-26T22:16:24",
+  "ultimo_update": "2026-12-27T22:58:13",
   "movimientos": [
     {
       "fecha": "2026-01-02",
@@ -142621,6 +142621,107 @@
       "cantidad": 1.0,
       "doc_id": "C1846",
       "nota": "porque no se envio desde vitacura porque no  estaba en stock fisico"
+    },
+    {
+      "fecha": "2026-12-27",
+      "sku": "TP",
+      "oficina": "PAT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23742
+    },
+    {
+      "fecha": "2026-12-27",
+      "sku": "CAMA",
+      "oficina": "PAT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23742
+    },
+    {
+      "fecha": "2026-12-27",
+      "sku": "AS",
+      "oficina": "PAT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23743
+    },
+    {
+      "fecha": "2026-12-27",
+      "sku": "CAC",
+      "oficina": "VIT",
+      "tipo": "produccion",
+      "cantidad": 3.0,
+      "doc_id": "R5888",
+      "costo": 0.0,
+      "nota": "Recepcion / CRISTIAN LAGOS"
+    },
+    {
+      "fecha": "2026-12-27",
+      "sku": "CHF",
+      "oficina": "VIT",
+      "tipo": "produccion",
+      "cantidad": 1.0,
+      "doc_id": "R5889",
+      "costo": 24000.0,
+      "nota": "Recepcion / CRISTIAN LAGOS"
+    },
+    {
+      "fecha": "2026-12-27",
+      "sku": "FC",
+      "oficina": "VIT",
+      "tipo": "produccion",
+      "cantidad": 2.0,
+      "doc_id": "R5890",
+      "costo": 12360.42,
+      "nota": "Recepcion / CRISTIAN LAGOS"
+    },
+    {
+      "fecha": "2026-12-27",
+      "sku": "TMF",
+      "oficina": "VIT",
+      "tipo": "produccion",
+      "cantidad": 19.0,
+      "doc_id": "R5891",
+      "costo": 35000.0,
+      "nota": "Recepcion / CRISTIAN LAGOS"
+    },
+    {
+      "fecha": "2026-12-27",
+      "sku": "TCH",
+      "oficina": "VIT",
+      "tipo": "produccion",
+      "cantidad": 11.0,
+      "doc_id": "R5892",
+      "costo": 35000.0,
+      "nota": "Recepcion / CRISTIAN LAGOS"
+    },
+    {
+      "fecha": "2026-12-27",
+      "sku": "MCC",
+      "oficina": "VIT",
+      "tipo": "consumo",
+      "cantidad": 1.0,
+      "doc_id": "C1847",
+      "nota": "AJUSTE"
+    },
+    {
+      "fecha": "2026-12-27",
+      "sku": "AS",
+      "oficina": "PAT",
+      "tipo": "consumo",
+      "cantidad": 1.0,
+      "doc_id": 0,
+      "inferido": true
+    },
+    {
+      "fecha": "2026-12-27",
+      "sku": "FC",
+      "oficina": "VIT",
+      "tipo": "consumo",
+      "cantidad": 1.0,
+      "doc_id": 0,
+      "inferido": true
     }
   ],
   "docs_ignorar": [
@@ -142973,6 +143074,6 @@
       "venta"
     ]
   ],
-  "ultima_recepcion_id": 5887,
-  "ultimo_consumo_id": 1846
+  "ultima_recepcion_id": 5892,
+  "ultimo_consumo_id": 1847
 }

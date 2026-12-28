@@ -1,105 +1,56 @@
 {
-  "fecha": "2026-12-26",
+  "fecha": "2026-12-27",
   "entradas": [],
-  "salidas": [],
-  "recepciones": [
-    {
-      "sku": "CAMA",
-      "oficina": "PAT",
-      "cantidad": 2.0,
-      "nota": "Recepcion / YALECI CHIQUINQUIRA"
-    },
+  "salidas": [
     {
       "sku": "AS",
       "oficina": "PAT",
-      "cantidad": 3.0,
-      "nota": "Recepcion / YALECI CHIQUINQUIRA"
+      "cantidad": 1.0
     },
     {
-      "sku": "BAP",
-      "oficina": "PAT",
-      "cantidad": 1.0,
-      "nota": "Recepcion / YALECI CHIQUINQUIRA"
+      "sku": "FC",
+      "oficina": "VIT",
+      "cantidad": 1.0
+    }
+  ],
+  "recepciones": [
+    {
+      "sku": "CAC",
+      "oficina": "VIT",
+      "cantidad": 3.0,
+      "nota": "Recepcion / CRISTIAN LAGOS"
     },
     {
       "sku": "CHF",
-      "oficina": "PAT",
-      "cantidad": 4.0,
-      "nota": "Recepcion / YALECI CHIQUINQUIRA"
-    },
-    {
-      "sku": "CDM",
-      "oficina": "PAT",
-      "cantidad": 3.0,
-      "nota": "Recepcion / YALECI CHIQUINQUIRA"
-    },
-    {
-      "sku": "MCC",
-      "oficina": "PAT",
-      "cantidad": 3.0,
-      "nota": "Recepcion / YALECI CHIQUINQUIRA"
-    },
-    {
-      "sku": "OP",
-      "oficina": "PAT",
+      "oficina": "VIT",
       "cantidad": 1.0,
-      "nota": "Recepcion / YALECI CHIQUINQUIRA"
+      "nota": "Recepcion / CRISTIAN LAGOS"
     },
     {
-      "sku": "TCM",
-      "oficina": "PAT",
-      "cantidad": 1.0,
-      "nota": "Recepcion / YALECI CHIQUINQUIRA"
-    },
-    {
-      "sku": "TPP",
-      "oficina": "PAT",
-      "cantidad": 1.0,
-      "nota": "Recepcion / YALECI CHIQUINQUIRA"
-    },
-    {
-      "sku": "TSA",
-      "oficina": "PAT",
+      "sku": "FC",
+      "oficina": "VIT",
       "cantidad": 2.0,
-      "nota": "Recepcion / YALECI CHIQUINQUIRA"
-    },
-    {
-      "sku": "TIRAS",
-      "oficina": "PAT",
-      "cantidad": 6.0,
-      "nota": "Recepcion / YALECI CHIQUINQUIRA"
-    },
-    {
-      "sku": "TBN",
-      "oficina": "PAT",
-      "cantidad": 4.0,
-      "nota": "Recepcion / YALECI CHIQUINQUIRA"
+      "nota": "Recepcion / CRISTIAN LAGOS"
     },
     {
       "sku": "TMF",
-      "oficina": "PAT",
-      "cantidad": 3.0,
-      "nota": "Recepcion / YALECI CHIQUINQUIRA"
+      "oficina": "VIT",
+      "cantidad": 19.0,
+      "nota": "Recepcion / CRISTIAN LAGOS"
     },
     {
-      "sku": "TPP",
-      "oficina": "PAT",
-      "cantidad": 1.0,
-      "nota": "216"
+      "sku": "TCH",
+      "oficina": "VIT",
+      "cantidad": 11.0,
+      "nota": "Recepcion / CRISTIAN LAGOS"
     }
   ],
   "consumos": [
     {
       "sku": "MCC",
-      "oficina": "PAT",
-      "cantidad": 3.0,
-      "nota": "porque no se envio desde vitacura porque no  estaba en stock fisico"
-    },
-    {
-      "sku": "OP",
-      "oficina": "PAT",
+      "oficina": "VIT",
       "cantidad": 1.0,
-      "nota": "porque no se envio desde vitacura porque no  estaba en stock fisico"
+      "nota": "AJUSTE"
     }
   ]
 }
