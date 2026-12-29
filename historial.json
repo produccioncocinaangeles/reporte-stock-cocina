@@ -1,5 +1,5 @@
 {
-  "ultimo_update": "2026-12-27T22:58:13",
+  "ultimo_update": "2026-12-29T01:08:56",
   "movimientos": [
     {
       "fecha": "2026-01-02",
@@ -142722,6 +142722,245 @@
       "cantidad": 1.0,
       "doc_id": 0,
       "inferido": true
+    },
+    {
+      "fecha": "2026-12-28",
+      "sku": "POND",
+      "oficina": "VIT",
+      "tipo": "venta",
+      "cantidad": 2.0,
+      "doc_id": 23745
+    },
+    {
+      "fecha": "2026-12-28",
+      "sku": "SA",
+      "oficina": "VIT",
+      "tipo": "venta",
+      "cantidad": 2.0,
+      "doc_id": 23746
+    },
+    {
+      "fecha": "2026-12-28",
+      "sku": "CAC",
+      "oficina": "VIT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23749
+    },
+    {
+      "fecha": "2026-12-28",
+      "sku": "VAT",
+      "oficina": "VIT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23749
+    },
+    {
+      "fecha": "2026-12-28",
+      "sku": "MCL",
+      "oficina": "VIT",
+      "tipo": "venta",
+      "cantidad": 6.0,
+      "doc_id": 23753
+    },
+    {
+      "fecha": "2026-12-28",
+      "sku": "D",
+      "oficina": "VIT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23753
+    },
+    {
+      "fecha": "2026-12-28",
+      "sku": "CC",
+      "oficina": "VIT",
+      "tipo": "venta",
+      "cantidad": 2.0,
+      "doc_id": 23754
+    },
+    {
+      "fecha": "2026-12-28",
+      "sku": "D",
+      "oficina": "VIT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23754
+    },
+    {
+      "fecha": "2026-12-28",
+      "sku": "CAMA",
+      "oficina": "VIT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23758
+    },
+    {
+      "fecha": "2026-12-28",
+      "sku": "LCM",
+      "oficina": "PAT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23744
+    },
+    {
+      "fecha": "2026-12-28",
+      "sku": "MCL",
+      "oficina": "PAT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23747
+    },
+    {
+      "fecha": "2026-12-28",
+      "sku": "AS",
+      "oficina": "PAT",
+      "tipo": "venta",
+      "cantidad": 3.0,
+      "doc_id": 23748
+    },
+    {
+      "fecha": "2026-12-28",
+      "sku": "BAP",
+      "oficina": "PAT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23748
+    },
+    {
+      "fecha": "2026-12-28",
+      "sku": "THF",
+      "oficina": "PAT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23748
+    },
+    {
+      "fecha": "2026-12-28",
+      "sku": "CLC",
+      "oficina": "PAT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23750
+    },
+    {
+      "fecha": "2026-12-28",
+      "sku": "TSA",
+      "oficina": "PAT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23750
+    },
+    {
+      "fecha": "2026-12-28",
+      "sku": "GHD",
+      "oficina": "PAT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23751
+    },
+    {
+      "fecha": "2026-12-28",
+      "sku": "FC",
+      "oficina": "PAT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23752
+    },
+    {
+      "fecha": "2026-12-28",
+      "sku": "CLC",
+      "oficina": "PAT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23755
+    },
+    {
+      "fecha": "2026-12-28",
+      "sku": "JGN",
+      "oficina": "PAT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23756
+    },
+    {
+      "fecha": "2026-12-28",
+      "sku": "PAPEL",
+      "oficina": "PAT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23757
+    },
+    {
+      "fecha": "2026-12-28",
+      "sku": "BADIAC",
+      "oficina": "PAT",
+      "tipo": "venta",
+      "cantidad": 2.0,
+      "doc_id": 23757
+    },
+    {
+      "fecha": "2026-12-28",
+      "sku": "ORZO",
+      "oficina": "PAT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23757
+    },
+    {
+      "fecha": "2026-12-28",
+      "sku": "CSA",
+      "oficina": "PAT",
+      "tipo": "venta",
+      "cantidad": 1.0,
+      "doc_id": 23759
+    },
+    {
+      "fecha": "2026-12-28",
+      "sku": "CC",
+      "oficina": "VIT",
+      "tipo": "produccion",
+      "cantidad": 2.0,
+      "doc_id": "R5893",
+      "costo": 52000.0,
+      "nota": "Ajuste de Stock: Bernardita  Alamos"
+    },
+    {
+      "fecha": "2026-12-28",
+      "sku": "JGN",
+      "oficina": "PAT",
+      "tipo": "produccion",
+      "cantidad": 1.0,
+      "doc_id": "R5894",
+      "costo": 0.0,
+      "nota": "Ajuste de Stock: Bernardita  Alamos"
+    },
+    {
+      "fecha": "2026-12-29",
+      "sku": "AS",
+      "oficina": "PAT",
+      "tipo": "produccion",
+      "cantidad": 1.0,
+      "doc_id": 0,
+      "inferido": true
+    },
+    {
+      "fecha": "2026-12-29",
+      "sku": "FC",
+      "oficina": "VIT",
+      "tipo": "produccion",
+      "cantidad": 1.0,
+      "doc_id": 0,
+      "inferido": true
+    },
+    {
+      "fecha": "2026-12-29",
+      "sku": "P",
+      "oficina": "VIT",
+      "tipo": "produccion",
+      "cantidad": 1.0,
+      "doc_id": 0,
+      "inferido": true
     }
   ],
   "docs_ignorar": [
@@ -143074,6 +143313,6 @@
       "venta"
     ]
   ],
-  "ultima_recepcion_id": 5892,
+  "ultima_recepcion_id": 5894,
   "ultimo_consumo_id": 1847
 }

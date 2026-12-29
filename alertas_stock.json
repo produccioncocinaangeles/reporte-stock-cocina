@@ -1,7 +1,6 @@
 {
-  "fecha": "2026-12-27",
-  "entradas": [],
-  "salidas": [
+  "fecha": "2026-12-29",
+  "entradas": [
     {
       "sku": "AS",
       "oficina": "PAT",
@@ -11,46 +10,27 @@
       "sku": "FC",
       "oficina": "VIT",
       "cantidad": 1.0
+    },
+    {
+      "sku": "P",
+      "oficina": "VIT",
+      "cantidad": 1.0
     }
   ],
+  "salidas": [],
   "recepciones": [
     {
-      "sku": "CAC",
-      "oficina": "VIT",
-      "cantidad": 3.0,
-      "nota": "Recepcion / CRISTIAN LAGOS"
-    },
-    {
-      "sku": "CHF",
-      "oficina": "VIT",
-      "cantidad": 1.0,
-      "nota": "Recepcion / CRISTIAN LAGOS"
-    },
-    {
-      "sku": "FC",
+      "sku": "CC",
       "oficina": "VIT",
       "cantidad": 2.0,
-      "nota": "Recepcion / CRISTIAN LAGOS"
+      "nota": "Ajuste de Stock: Bernardita  Alamos"
     },
     {
-      "sku": "TMF",
-      "oficina": "VIT",
-      "cantidad": 19.0,
-      "nota": "Recepcion / CRISTIAN LAGOS"
-    },
-    {
-      "sku": "TCH",
-      "oficina": "VIT",
-      "cantidad": 11.0,
-      "nota": "Recepcion / CRISTIAN LAGOS"
+      "sku": "JGN",
+      "oficina": "PAT",
+      "cantidad": 1.0,
+      "nota": "Ajuste de Stock: Bernardita  Alamos"
     }
   ],
-  "consumos": [
-    {
-      "sku": "MCC",
-      "oficina": "VIT",
-      "cantidad": 1.0,
-      "nota": "AJUSTE"
-    }
-  ]
+  "consumos": []
 }
