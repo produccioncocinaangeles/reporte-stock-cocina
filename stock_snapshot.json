@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-29",
+  "fecha": "2026-12-30",
   "stock": {
     "OP": {
       "vit": 0,
@@ -11,14 +11,14 @@
     },
     "MCL": {
       "vit": 0,
-      "pat": 1
+      "pat": 0
     },
     "CJ": {
       "vit": 0,
       "pat": 1
     },
     "CLC": {
-      "vit": 0,
+      "vit": 18,
       "pat": 0
     },
     "MCJ": {
@@ -26,8 +26,8 @@
       "pat": 0
     },
     "RC": {
-      "vit": 0,
-      "pat": 0
+      "vit": 2,
+      "pat": 3
     },
     "LA": {
       "vit": 0,
@@ -42,11 +42,11 @@
       "pat": 0
     },
     "TLS": {
-      "vit": 6,
-      "pat": 1
+      "vit": 0,
+      "pat": 3
     },
     "CL": {
-      "vit": 8,
+      "vit": 5,
       "pat": 0
     },
     "LS": {
@@ -58,35 +58,35 @@
       "pat": 0
     },
     "PC": {
-      "vit": 0,
-      "pat": 0
+      "vit": 4,
+      "pat": 2
     },
     "MMR": {
       "vit": 0,
       "pat": 0
     },
     "TS": {
-      "vit": 6,
-      "pat": 4
+      "vit": 2,
+      "pat": 2
     },
     "ÑJ": {
       "vit": 0,
       "pat": 1
     },
     "TSA": {
-      "vit": 8,
+      "vit": 7,
       "pat": 3
     },
     "RB": {
-      "vit": 1,
-      "pat": 0
+      "vit": 3,
+      "pat": 3
     },
     "CF": {
       "vit": 0,
       "pat": 0
     },
     "RS": {
-      "vit": 0,
+      "vit": 3,
       "pat": 0
     },
     "FCT": {
@@ -98,36 +98,36 @@
       "pat": 0
     },
     "ÑP": {
-      "vit": 0,
-      "pat": 0
+      "vit": 1,
+      "pat": 1
     },
     "TF": {
       "vit": 0,
       "pat": 0
     },
     "MCC": {
-      "vit": 2,
+      "vit": 0,
       "pat": 0
     },
     "CAMA": {
-      "vit": 2,
-      "pat": 3
+      "vit": 5,
+      "pat": 8
     },
     "TPP": {
       "vit": 4,
-      "pat": 1
+      "pat": 0
     },
     "RA": {
-      "vit": 0,
-      "pat": 1
+      "vit": 2,
+      "pat": 4
     },
     "AS": {
-      "vit": 7,
-      "pat": 8
+      "vit": 8,
+      "pat": 5
     },
     "PAC": {
-      "vit": 0,
-      "pat": 0
+      "vit": 20,
+      "pat": 5
     },
     "EM": {
       "vit": 0,
@@ -142,20 +142,20 @@
       "pat": 0
     },
     "BAP": {
-      "vit": 1,
+      "vit": 0,
       "pat": 0
     },
     "MIGNON": {
       "vit": 0,
-      "pat": 1
+      "pat": 0
     },
     "PV": {
-      "vit": 4,
-      "pat": 1
+      "vit": 1,
+      "pat": 0
     },
     "TA": {
-      "vit": 5,
-      "pat": 2
+      "vit": 1,
+      "pat": 0
     },
     "MMRM": {
       "vit": 0,
@@ -163,7 +163,7 @@
     },
     "LR": {
       "vit": 0,
-      "pat": 0
+      "pat": 1
     },
     "CP": {
       "vit": 0,
@@ -182,12 +182,12 @@
       "pat": 1
     },
     "TCM": {
-      "vit": 2,
-      "pat": 4
+      "vit": 0,
+      "pat": 3
     },
     "PCP": {
-      "vit": 12,
-      "pat": 6
+      "vit": 10,
+      "pat": 3
     },
     "EC": {
       "vit": 0,
@@ -199,66 +199,66 @@
     },
     "SSA": {
       "vit": 0,
-      "pat": 1
+      "pat": 0
     },
     "LM": {
       "vit": 0,
-      "pat": 1
+      "pat": 0
     },
     "CAC": {
-      "vit": 2,
-      "pat": 3
+      "vit": 0,
+      "pat": 2
     },
     "TPU": {
       "vit": 0,
       "pat": 0
     },
     "SA": {
-      "vit": 59,
-      "pat": 150
+      "vit": 55,
+      "pat": 148
     },
     "CAMAC": {
       "vit": 0,
-      "pat": 1
+      "pat": 0
     },
     "CBN": {
       "vit": 0,
       "pat": 0
     },
     "CDL": {
-      "vit": 15,
-      "pat": 4
+      "vit": 12,
+      "pat": 3
     },
     "CDM": {
-      "vit": 6,
-      "pat": 5
+      "vit": 2,
+      "pat": 4
     },
     "CHF": {
-      "vit": 14,
+      "vit": 9,
       "pat": 7
     },
     "FC": {
-      "vit": 2,
-      "pat": 2
+      "vit": 1,
+      "pat": 1
     },
     "GHD": {
       "vit": 0,
       "pat": 0
     },
     "P": {
-      "vit": 6,
+      "vit": 7,
       "pat": 11
     },
     "TBN": {
-      "vit": 13,
-      "pat": 4
+      "vit": 10,
+      "pat": 3
     },
     "TCF": {
       "vit": 0,
       "pat": 2
     },
     "TCH": {
-      "vit": 18,
+      "vit": 10,
       "pat": 4
     },
     "THM": {
@@ -266,8 +266,8 @@
       "pat": 2
     },
     "TMF": {
-      "vit": 17,
-      "pat": 6
+      "vit": 16,
+      "pat": 5
     },
     "THF": {
       "vit": 3,
